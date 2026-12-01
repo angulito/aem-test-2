@@ -1,0 +1,55 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-11-24T15:12:09.617Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-24T15:12:09.617Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "index"
+  ],
+  "steps": [
+    {
+      "slug": "index",
+      "path": "/",
+      "templateId": "index",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "hero",
+          "edsBlockName": "hero"
+        },
+        {
+          "id": "feature",
+          "edsBlockName": "feature"
+        },
+        {
+          "id": "gallery",
+          "edsBlockName": "gallery"
+        },
+        {
+          "id": "testimonials",
+          "edsBlockName": "testimonials"
+        },
+        {
+          "id": "articles",
+          "edsBlockName": "articles"
+        },
+        {
+          "id": "faq",
+          "edsBlockName": "faq"
+        },
+        {
+          "id": "cta",
+          "edsBlockName": "cta"
+        }
+      ],
+      "reuse": []
+    }
+  ]
+}

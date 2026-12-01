@@ -1,0 +1,14 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.wknd-trendsetters.site/ (live side from cache stardust/replica/gates/index-360/chrome-live.json, probed 2026-11-24T14:53:02.978Z — delete the file to re-probe)
+  build: http://localhost:8791/index-proposed.html
+
+■ header: 1 delta(s) — 2 paired of 2/2 texts, 2/2 icons
+  region live:  div.navbar — auto-detected (no usable <header> landmark), box 0,0 360×83; selector body > div
+  region build: div.site-header — auto-detected (no usable <header> landmark), box 0,0 360×83; selector body > div
+  PAIR         "Subscribe"  Δx -34px (256→222); <a> box 119×50 → 95×50; <a> paddingLeft 24px → 12px
+
+■ footer: ✓ parity — 19 paired of 19/19 texts, 6/6 icons
+  region live:  footer.footer.inverse-footer — outermost <footer>, box 0,9036 360×1038; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,9036 360×1038; selector body > footer
+
+✗ 1 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

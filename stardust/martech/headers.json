@@ -1,0 +1,6 @@
+{
+ "cache-control": "public, max-age=0, must-revalidate",
+ "referrer-policy": "strict-origin-when-cross-origin",
+ "server": "cloudflare",
+ "x-content-type-options": "nosniff"
+}

@@ -1,0 +1,31 @@
+{
+  "org": "aemcoder",
+  "site": "5daa99d3",
+  "blocks": [
+    "articles",
+    "cta",
+    "faq",
+    "feature",
+    "gallery",
+    "hero",
+    "testimonials"
+  ],
+  "variants": 7,
+  "templates": [
+    "Index"
+  ],
+  "pages": [
+    "/"
+  ],
+  "rows": [
+    {
+      "title": "Blocks",
+      "path": "https://content.da.live/aemcoder/5daa99d3/library/blocks.json"
+    },
+    {
+      "title": "Templates",
+      "path": "https://content.da.live/aemcoder/5daa99d3/library/templates.json"
+    }
+  ],
+  "at": "2026-11-24T15:55:04.940Z"
+}

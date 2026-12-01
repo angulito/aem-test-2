@@ -1,0 +1,95 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-11-24T15:56:35.014Z",
+  "origin": "https://main--5daa99d3--aemcoder.aem.live",
+  "parity": "stardust/dynamics/parity.json",
+  "contract": "stardust/martech-contract.json"
+ },
+ "results": [
+  {
+   "feature": "testimonials tabs",
+   "id": "testimonials-tabs",
+   "class": "I",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "4 × .testimonials [role=tab] (min 4)",
+   "thirdParty": "",
+   "ms": 2847,
+   "environmentLimit": null
+  },
+  {
+   "feature": "testimonials tabs",
+   "id": "testimonials-tabs",
+   "class": "I",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "4 × .testimonials [role=tabpanel] (min 4)",
+   "thirdParty": "",
+   "ms": 2288,
+   "environmentLimit": null
+  },
+  {
+   "feature": "FAQ accordion",
+   "id": "faq-accordion",
+   "class": "I",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "4 × .faq .faq-item (min 4)",
+   "thirdParty": "",
+   "ms": 2321,
+   "environmentLimit": null
+  },
+  {
+   "feature": "FAQ accordion",
+   "id": "faq-accordion",
+   "class": "I",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "4 × .faq button[aria-expanded] (min 4)",
+   "thirdParty": "",
+   "ms": 2336,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header mega menu, dropdown and mobile toggle",
+   "id": "nav-menus",
+   "class": "I",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × header .mega (min 1)",
+   "thirdParty": "",
+   "ms": 2392,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header mega menu, dropdown and mobile toggle",
+   "id": "nav-menus",
+   "class": "I",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 1 page(s)",
+   "thirdParty": "",
+   "ms": 2294,
+   "environmentLimit": null
+  },
+  {
+   "feature": "martech: consent + tag routing",
+   "id": "martech",
+   "class": "T",
+   "status": "scaffolded-off",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (1 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6416,
+   "environmentLimit": null
+  }
+ ]
+}

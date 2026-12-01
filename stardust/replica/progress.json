@@ -1,0 +1,20 @@
+{
+  "_provenance": { "writtenBy": "stardust:replica", "writtenAt": "2026-11-24T15:10:00Z" },
+  "archetypes": {
+    "landing": {
+      "slug": "index",
+      "rep_url": "https://www.wknd-trendsetters.site/",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "status": "passed",
+      "gates": {
+        "1440": { "rounds": 3, "final": "iter3", "pixel": "0.00%", "dh": 0, "overflow": "ok", "clipped": 0, "contentDiff": "0 red / 0 yellow", "chromeParity": "quiet", "headerContract": "PASS", "verdict": "PASS" },
+        "360": { "rounds": 3, "final": "iter3", "pixel": "0.10%", "dh": 0, "overflow": "ok", "clipped": 0, "contentDiff": "0 red / 0 yellow", "chromeParity": "1 delta (Subscribe padding — register R1)", "headerContract": "PASS", "verdict": "PASS", "decision": "accept-residual (R1)" }
+      },
+      "capProbe": "PASS at 2560 (0 of 8 rows failed)",
+      "gateAllPrototype": { "1440": "PASS", "360": "PASS" },
+      "residuals": ["360: chrome-parity Subscribe padding-inline 24→12 px, Δx -34 px — register R1 (source header overflows 61 px)"],
+      "motion": { "observed": 11, "implemented": 11, "dead": ["header scroll-morph", "#tab-1 widget frames", ".faq-question widget frames"] },
+      "approvedBy": "hands-off"
+    }
+  }
+}

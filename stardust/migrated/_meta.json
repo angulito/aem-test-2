@@ -1,0 +1,149 @@
+{
+  "slug": "index",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "feature",
+    "gallery",
+    "testimonials",
+    "articles",
+    "faq",
+    "cta"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "a65e5a9141ea",
+    "footer": "54a235a63afc",
+    "css": "eb297b40cc54"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "WKND Trendsetters - Fresh Looks, Bold Stories, Real Life",
+    "description": "Discover the latest fashion trends, style tips, and stories for young trendsetters.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "WKND Trendsetters - Fresh Looks, Bold Stories, Real Life",
+    "description": "Discover the latest fashion trends, style tips, and stories for young trendsetters.",
+    "url": "https://www.wknd-trendsetters.site/"
+  },
+  "migratedAt": "2026-11-24T15:11:18Z",
+  "designMdSha": "fd68b47bd7cb",
+  "designJsonSha": "dd9e5bc76801",
+  "sourceCurrentSha": "2b209c44511f",
+  "sourceProposedSha": "f521cfa049f4",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 25,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/fashion-trends-young-adults-casual-sport",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fashion-trends-young-adults-casual-sport",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fashion-trends-young-adults-casual-sport",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fashion-trends-young-adults",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fashion-trends-young-adults",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fashion-trends-young-adults",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fashion-trends-of-the-season",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/faq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/faq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fashion-insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog/latest-trends-young-casual-fashion",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog/fashion-trends-young-culture",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog/fashion-trends-young-style",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog/fashion-blog-post",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "index.html",
+  "outputPathDefault": null,
+  "sidecar": "_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.wknd-trendsetters.site/",
+  "width": 1440,
+  "at": "2026-11-24T14:58:49.669Z",
+  "originBaseline": {
+    "capturedAt": "2026-11-24T14:58:49.669Z",
+    "height": 5667
+  }
+}

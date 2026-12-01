@@ -1,0 +1,421 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-24T14:52:33.931Z",
+  "url": "https://www.wknd-trendsetters.site/",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.wknd-trendsetters.site/",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 10074,
+  "scrollWidth": 421,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": true,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Instrument Sans\", sans-serif",
+    "n": 49
+   },
+   {
+    "stack": "Syncopate, sans-serif",
+    "n": 14
+   },
+   {
+    "stack": "Arial",
+    "n": 8
+   }
+  ],
+  "loadedFaces": [
+   "Instrument Sans 400 700 normal",
+   "Syncopate 700 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14/22.4 400 Instrument Sans",
+    "fontSize": 14,
+    "lineHeight": 22.4,
+    "fontWeight": "400",
+    "fontFamily": "Instrument Sans",
+    "textTransform": "none",
+    "n": 24,
+    "roles": {
+     "span": 5,
+     "link": 19
+    },
+    "sample": "By"
+   },
+   {
+    "key": "18/28.8 400 Instrument Sans",
+    "fontSize": 18,
+    "lineHeight": 28.8,
+    "fontWeight": "400",
+    "fontFamily": "Instrument Sans",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "p": 5
+    },
+    "sample": "Dive into our latest style adventures—see how young trendsetters own every mome…"
+   },
+   {
+    "key": "24/26.4 700 Syncopate uppercase",
+    "fontSize": 24,
+    "lineHeight": 26.4,
+    "fontWeight": "700",
+    "fontFamily": "Syncopate",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "h2": 4
+    },
+    "sample": "Fresh looks, bold moves, real stories"
+   },
+   {
+    "key": "18/19.8 700 Syncopate uppercase",
+    "fontSize": 18,
+    "lineHeight": 19.8,
+    "fontWeight": "700",
+    "fontFamily": "Syncopate",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "h3": 4
+    },
+    "sample": "Tennis style, redefined"
+   },
+   {
+    "key": "18/28.8 600 Instrument Sans",
+    "fontSize": 18,
+    "lineHeight": 28.8,
+    "fontWeight": "600",
+    "fontFamily": "Instrument Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "span": 4
+    },
+    "sample": "How do I spot the latest trends?"
+   },
+   {
+    "key": "16/27.2 400 Instrument Sans",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "400",
+    "fontFamily": "Instrument Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "p": 4
+    },
+    "sample": "We keep it fresh! Check our weekly trend roundups and street style snaps for wh…"
+   },
+   {
+    "key": "14/22.4 700 Arial",
+    "fontSize": 14,
+    "lineHeight": 22.4,
+    "fontWeight": "700",
+    "fontFamily": "Arial",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "button": 4
+    },
+    "sample": "Alex Rivera"
+   },
+   {
+    "key": "14/22.4 400 Arial",
+    "fontSize": 14,
+    "lineHeight": 22.4,
+    "fontWeight": "400",
+    "fontFamily": "Arial",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "button": 4
+    },
+    "sample": "Streetwear Enthusiast"
+   },
+   {
+    "key": "12/19.2 600 Instrument Sans uppercase",
+    "fontSize": 12,
+    "lineHeight": 19.2,
+    "fontWeight": "600",
+    "fontFamily": "Instrument Sans",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "Casual Cool"
+   },
+   {
+    "key": "14/22.4 600 Instrument Sans",
+    "fontSize": 14,
+    "lineHeight": 22.4,
+    "fontWeight": "600",
+    "fontFamily": "Instrument Sans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "See case"
+   },
+   {
+    "key": "14/15.4 700 Syncopate uppercase",
+    "fontSize": 14,
+    "lineHeight": 15.4,
+    "fontWeight": "700",
+    "fontFamily": "Syncopate",
+    "textTransform": "uppercase",
+    "n": 3,
+    "roles": {
+     "h2": 3
+    },
+    "sample": "Trends"
+   },
+   {
+    "key": "28/30.8 700 Syncopate uppercase",
+    "fontSize": 28,
+    "lineHeight": 30.8,
+    "fontWeight": "700",
+    "fontFamily": "Syncopate",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "h1": 1,
+     "h2": 1
+    },
+    "sample": "Fresh looks, bold stories, real life"
+   },
+   {
+    "key": "16/25.6 500 Instrument Sans",
+    "fontSize": 16,
+    "lineHeight": 25.6,
+    "fontWeight": "500",
+    "fontFamily": "Instrument Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Home"
+   },
+   {
+    "key": "20/32 700 Instrument Sans",
+    "fontSize": 20,
+    "lineHeight": 32,
+    "fontWeight": "700",
+    "fontFamily": "Instrument Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Alex Rivera"
+   },
+   {
+    "key": "20/32 400 Instrument Sans",
+    "fontSize": 20,
+    "lineHeight": 32,
+    "fontWeight": "400",
+    "fontFamily": "Instrument Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "“Wearing new brands makes every day feel like a runway. I love mixing sporty vi…"
+   },
+   {
+    "key": "16/25.6 400 Instrument Sans",
+    "fontSize": 16,
+    "lineHeight": 25.6,
+    "fontWeight": "400",
+    "fontFamily": "Instrument Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Streetwear Enthusiast"
+   },
+   {
+    "key": "14/22.4 700 Syncopate uppercase",
+    "fontSize": 14,
+    "lineHeight": 22.4,
+    "fontWeight": "700",
+    "fontFamily": "Syncopate",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Fashion Blog"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 36
+   },
+   {
+    "color": "rgb(153, 153, 153)",
+    "n": 18
+   },
+   {
+    "color": "rgb(102, 102, 102)",
+    "n": 9
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 4
+   },
+   {
+    "color": "rgb(64, 64, 64)",
+    "n": 4
+   }
+  ],
+  "container": {
+   "left": 16,
+   "right": 16,
+   "content": 328,
+   "leftCommon": {
+    "x": 16,
+    "n": 13
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":83,"h":1244,"background":"rgb(245, 245, 245)","paddingTop":64,"paddingBottom":64,"selectorHint":"header.section.secondary-section","firstText":"Fresh looks, bold stories, real life"},
+  {"i":1,"region":"main","y":1328,"h":576,"background":"none","paddingTop":64,"paddingBottom":64,"selectorHint":"section.section","firstText":"Home"},
+  {"i":2,"region":"main","y":1904,"h":2994,"background":"rgb(245, 245, 245)","paddingTop":64,"paddingBottom":64,"selectorHint":"section.section.secondary-section","firstText":"Style in every snapshot"},
+  {"i":3,"region":"main","y":4898,"h":1032,"background":"none","paddingTop":64,"paddingBottom":64,"selectorHint":"section.section","firstText":"Alex Rivera"},
+  {"i":4,"region":"main","y":5929,"h":1598,"background":"rgb(245, 245, 245)","paddingTop":64,"paddingBottom":64,"selectorHint":"section.section.secondary-section","firstText":"Latest articles"},
+  {"i":5,"region":"main","y":7527,"h":770,"background":"none","paddingTop":64,"paddingBottom":64,"selectorHint":"section.section","firstText":"Got questions? We've got answers."},
+  {"i":6,"region":"main","y":8297,"h":739,"background":"rgb(0, 0, 0)","paddingTop":64,"paddingBottom":64,"selectorHint":"section.section.inverse-section","firstText":"Fresh looks, bold stories, real life"},
+  {"i":7,"region":"footer","y":9036,"h":1038,"background":"rgb(0, 0, 0)","paddingTop":80,"paddingBottom":80,"selectorHint":"footer.footer.inverse-footer","firstText":"Fashion Blog"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"text","tag":"h1","role":"h1","text":"Fresh looks, bold stories, real life","x":16,"y":147,"w":328,"h":92,"fontFamily":"Syncopate","fontSize":28,"lineHeight":30.8,"fontWeight":"700","letterSpacing":-0.56,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":0,"region":"header","kind":"text","tag":"p","role":null,"text":"Dive into our latest style adventures—see how young trendsetters own every mome…","x":16,"y":264,"w":328,"h":115,"fontFamily":"Instrument Sans","fontSize":18,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":4},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"See case","x":16,"y":411,"w":328,"h":50,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/case-studies"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"All stories","x":16,"y":477,"w":328,"h":50,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/fashion-insights"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":null,"text":"Hip-hop dance style","x":16,"y":592,"w":328,"h":219,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/hero-hiphop-dance.avif"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":null,"text":"Family on vacation","x":16,"y":818,"w":328,"h":219,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/hero-family-vacation.avif"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":null,"text":"Music fans at concert","x":16,"y":1045,"w":328,"h":219,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/hero-music-concert.avif"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Thrilling adventure spots","x":16,"y":1392,"w":328,"h":219,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/adventure-spots.avif"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Home","x":16,"y":1634,"w":45,"h":26,"fontFamily":"Instrument Sans","fontSize":16,"lineHeight":25.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":69,"y":1641,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Case studies","x":89,"y":1634,"w":94,"h":26,"fontFamily":"Instrument Sans","fontSize":16,"lineHeight":25.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"/case-studies"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Fresh looks, bold moves, real stories","x":16,"y":1692,"w":328,"h":79,"fontFamily":"Syncopate","fontSize":24,"lineHeight":26.4,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"By","x":16,"y":1787,"w":16,"h":22,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Taylor Brooks","x":36,"y":1787,"w":86,"h":22,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"June 12, 2024","x":16,"y":1818,"w":86,"h":22,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"•","x":106,"y":1818,"w":4,"h":22,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"4 min read","x":114,"y":1818,"w":67,"h":22,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Style in every snapshot","x":16,"y":1968,"w":328,"h":53,"fontFamily":"Syncopate","fontSize":24,"lineHeight":26.4,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Peek the latest looks in action","x":16,"y":2033,"w":328,"h":29,"fontFamily":"Instrument Sans","fontSize":18,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Hip-hop dance","x":16,"y":2126,"w":328,"h":328,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,328]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/hero-hiphop-dance.avif"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Beach destination","x":16,"y":2466,"w":328,"h":328,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,328]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/beach-destination.avif"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Concert crowd","x":16,"y":2806,"w":328,"h":328,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,328]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/concert-crowd.avif"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Campus life","x":16,"y":3146,"w":328,"h":328,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,328]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/campus-life.avif"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Gaming tournaments","x":16,"y":3486,"w":328,"h":328,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,328]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/gaming-tournaments.avif"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Mobile game character","x":16,"y":3826,"w":328,"h":328,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,328]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/mobile-game-character.avif"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Fashion inspiration","x":16,"y":4166,"w":328,"h":328,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,328]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/fashion-inspiration.avif"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Campus tour","x":16,"y":4506,"w":328,"h":328,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,328]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/campus-tour.avif"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Alex Rivera","x":16,"y":4962,"w":328,"h":246,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,246]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/hero-hiphop-dance.avif"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Alex Rivera","x":16,"y":5224,"w":328,"h":32,"fontFamily":"Instrument Sans","fontSize":20,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Streetwear Enthusiast","x":16,"y":5256,"w":328,"h":26,"fontFamily":"Instrument Sans","fontSize":16,"lineHeight":25.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"“Wearing new brands makes every day feel like a runway. I love mixing sporty vi…","x":16,"y":5313,"w":328,"h":128,"fontFamily":"Instrument Sans","fontSize":20,"lineHeight":32,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":4},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":33,"y":5506,"w":48,"h":48,"fit":"cover","shape":{"pos":"50% 50%","r":"9999px","by":[48,48]},"natural":[800,800],"src":"https://www.wknd-trendsetters.site/images/avatar-alex.avif"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Alex Rivera","x":89,"y":5508,"w":137,"h":22,"fontFamily":"Arial","fontSize":14,"lineHeight":22.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Streetwear Enthusiast","x":89,"y":5530,"w":137,"h":22,"fontFamily":"Arial","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":33,"y":5604,"w":48,"h":48,"fit":"cover","shape":{"pos":"50% 50%","r":"9999px","by":[48,48]},"natural":[800,800],"src":"https://www.wknd-trendsetters.site/images/avatar-taylor.avif"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Taylor Kim","x":89,"y":5606,"w":131,"h":22,"fontFamily":"Arial","fontSize":14,"lineHeight":22.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Casual Style Blogger","x":89,"y":5628,"w":131,"h":22,"fontFamily":"Arial","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":33,"y":5702,"w":48,"h":48,"fit":"cover","shape":{"pos":"50% 50%","r":"9999px","by":[48,48]},"natural":[800,800],"src":"https://www.wknd-trendsetters.site/images/avatar-jordan.avif"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Jordan Ellis","x":89,"y":5704,"w":85,"h":22,"fontFamily":"Arial","fontSize":14,"lineHeight":22.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Trend Spotter","x":89,"y":5726,"w":85,"h":22,"fontFamily":"Arial","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":33,"y":5800,"w":48,"h":48,"fit":"cover","shape":{"pos":"50% 50%","r":"9999px","by":[48,48]},"natural":[800,800],"src":"https://www.wknd-trendsetters.site/images/avatar-morgan.avif"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Morgan Blake","x":89,"y":5802,"w":127,"h":22,"fontFamily":"Arial","fontSize":14,"lineHeight":22.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Party Scene Curator","x":89,"y":5824,"w":127,"h":22,"fontFamily":"Arial","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Latest articles","x":16,"y":5993,"w":328,"h":26,"fontFamily":"Syncopate","fontSize":24,"lineHeight":26.4,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Fresh looks, bold moves","x":16,"y":6031,"w":328,"h":29,"fontFamily":"Instrument Sans","fontSize":18,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Tennis style, redefined","x":17,"y":6125,"w":326,"h":204,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,333]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/hero-hiphop-dance.avif","href":"/blog/latest-trends-young-casual-fashion"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"link","text":"Casual Cool","x":41,"y":6353,"w":116,"h":27,"fontFamily":"Instrument Sans","fontSize":12,"lineHeight":19.2,"fontWeight":"600","letterSpacing":0.6,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/blog/latest-trends-young-casual-fashion"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"link","text":"May 12","x":169,"y":6355,"w":43,"h":22,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"/blog/latest-trends-young-casual-fashion"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Tennis style, redefined","x":41,"y":6392,"w":278,"h":40,"fontFamily":"Syncopate","fontSize":18,"lineHeight":19.8,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/blog/latest-trends-young-casual-fashion"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Sunkissed and effortless","x":17,"y":6474,"w":326,"h":204,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,333]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/fundraising-event.avif","href":"/blog/fashion-trends-young-culture"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"link","text":"Beach Vibes","x":41,"y":6702,"w":108,"h":27,"fontFamily":"Instrument Sans","fontSize":12,"lineHeight":19.2,"fontWeight":"600","letterSpacing":0.6,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/blog/fashion-trends-young-culture"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"link","text":"May 10","x":161,"y":6704,"w":45,"h":22,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"/blog/fashion-trends-young-culture"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Sunkissed and effortless","x":41,"y":6741,"w":278,"h":40,"fontFamily":"Syncopate","fontSize":18,"lineHeight":19.8,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/blog/fashion-trends-young-culture"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Party fits that pop","x":17,"y":6822,"w":326,"h":204,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,313]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/hero-family-vacation.avif","href":"/blog/fashion-trends-young-style"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"link","text":"Night Out","x":41,"y":7050,"w":95,"h":27,"fontFamily":"Instrument Sans","fontSize":12,"lineHeight":19.2,"fontWeight":"600","letterSpacing":0.6,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/blog/fashion-trends-young-style"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"link","text":"May 8","x":148,"y":7052,"w":38,"h":22,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"/blog/fashion-trends-young-style"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Party fits that pop","x":41,"y":7089,"w":278,"h":20,"fontFamily":"Syncopate","fontSize":18,"lineHeight":19.8,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/blog/fashion-trends-young-style"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Game on, style up","x":17,"y":7151,"w":326,"h":204,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,313]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/mobile-game-character.avif","href":"/blog/fashion-blog-post"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"link","text":"Sport Mode","x":41,"y":7379,"w":110,"h":27,"fontFamily":"Instrument Sans","fontSize":12,"lineHeight":19.2,"fontWeight":"600","letterSpacing":0.6,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/blog/fashion-blog-post"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"link","text":"May 5","x":163,"y":7381,"w":38,"h":22,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"/blog/fashion-blog-post"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Game on, style up","x":41,"y":7418,"w":278,"h":20,"fontFamily":"Syncopate","fontSize":18,"lineHeight":19.8,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/blog/fashion-blog-post"},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Got questions? We've got answers.","x":16,"y":7591,"w":328,"h":79,"fontFamily":"Syncopate","fontSize":24,"lineHeight":26.4,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Fashion FAQs, answered fast","x":16,"y":7686,"w":328,"h":29,"fontFamily":"Instrument Sans","fontSize":18,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"span","role":null,"text":"How do I spot the latest trends?","x":49,"y":7804,"w":242,"h":58,"fontFamily":"Instrument Sans","fontSize":18,"lineHeight":28.8,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":291,"y":7823,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%","r":"16px","by":[328,108]}},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"We keep it fresh! Check our weekly trend roundups and street style snaps for wh…","x":49,"y":7885,"w":262,"h":82,"fontFamily":"Instrument Sans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(64, 64, 64)","lines":3},
+  {"section":5,"region":"main","kind":"text","tag":"span","role":null,"text":"Can I share my own outfit pics?","x":49,"y":7919,"w":242,"h":58,"fontFamily":"Instrument Sans","fontSize":18,"lineHeight":28.8,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":291,"y":7938,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%","r":"16px","by":[328,108]}},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Absolutely! Tag us on socials or use our upload form to get featured in our nex…","x":49,"y":8001,"w":262,"h":82,"fontFamily":"Instrument Sans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(64, 64, 64)","lines":3},
+  {"section":5,"region":"main","kind":"text","tag":"span","role":null,"text":"Where do you find your style inspo?","x":49,"y":8035,"w":242,"h":58,"fontFamily":"Instrument Sans","fontSize":18,"lineHeight":28.8,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":291,"y":8054,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%","r":"16px","by":[328,108]}},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"From city streets to beach parties, we're always on the lookout for bold looks …","x":49,"y":8117,"w":262,"h":82,"fontFamily":"Instrument Sans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(64, 64, 64)","lines":3},
+  {"section":5,"region":"main","kind":"text","tag":"span","role":null,"text":"How can I join your community?","x":49,"y":8151,"w":242,"h":58,"fontFamily":"Instrument Sans","fontSize":18,"lineHeight":28.8,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":291,"y":8169,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%","r":"16px","by":[328,108]}},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Sign up for our newsletter or jump into the comments—everyone's welcome to join…","x":49,"y":8232,"w":262,"h":82,"fontFamily":"Instrument Sans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(64, 64, 64)","lines":3},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":16,"y":8361,"w":328,"h":611,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[328,611]},"natural":[800,547],"src":"https://www.wknd-trendsetters.site/images/networking-event.avif"},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Fresh looks, bold stories, real life","x":80,"y":8425,"w":200,"h":154,"fontFamily":"Syncopate","fontSize":28,"lineHeight":30.8,"fontWeight":"700","letterSpacing":-0.56,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":5},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Dive into our latest case study: see how young trendsetters rock new brands fro…","x":80,"y":8595,"w":200,"h":230,"fontFamily":"Instrument Sans","fontSize":18,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":8},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"See more","x":80,"y":8858,"w":200,"h":50,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":9116,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Fashion Blog","x":16,"y":9116,"w":182,"h":32,"fontFamily":"Syncopate","fontSize":14,"lineHeight":22.4,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":26,"y":9202,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":74,"y":9202,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":122,"y":9202,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":170,"y":9202,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":218,"y":9202,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":7,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Trends","x":16,"y":9276,"w":328,"h":15,"fontFamily":"Syncopate","fontSize":14,"lineHeight":15.4,"fontWeight":"700","letterSpacing":0.7,"textTransform":"uppercase","textAlign":"start","color":"rgb(153, 153, 153)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Style","x":16,"y":9291,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Looks","x":16,"y":9330,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Events","x":16,"y":9368,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Brands","x":16,"y":9406,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Tips","x":16,"y":9445,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Inspire","x":16,"y":9531,"w":328,"h":15,"fontFamily":"Syncopate","fontSize":14,"lineHeight":15.4,"fontWeight":"700","letterSpacing":0.7,"textTransform":"uppercase","textAlign":"start","color":"rgb(153, 153, 153)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Stories","x":16,"y":9547,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"People","x":16,"y":9585,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Culture","x":16,"y":9623,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Vibes","x":16,"y":9662,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Fun","x":16,"y":9700,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Explore","x":16,"y":9787,"w":328,"h":15,"fontFamily":"Syncopate","fontSize":14,"lineHeight":15.4,"fontWeight":"700","letterSpacing":0.7,"textTransform":"uppercase","textAlign":"start","color":"rgb(153, 153, 153)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Travel","x":16,"y":9802,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Beach","x":16,"y":9840,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Night","x":16,"y":9879,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sport","x":16,"y":9917,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Chill","x":16,"y":9956,"w":328,"h":38,"fontFamily":"Instrument Sans","fontSize":14,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"#"}
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-11-24T15:00:54.524Z",
+          "verdict": "fail",
+          "kind": "first",
+          "overflow": true
+        },
+        {
+          "label": "iter2",
+          "at": "2026-11-24T15:04:14.671Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-11-24T15:07:57.684Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "only remaining item is chrome-parity 'Subscribe' Δx/padding at 360 — the registered R1 overflow fix (inconsistency-register.md); pixel 0.10%, Δh 0, overflow ok, clipped 0, content 0, header contract PASS",
+          "at": "2026-11-24T15:08:06.966Z",
+          "counted": 3
+        }
+      ]
+    },
+    "local-build": {
+      "rounds": [
+        {
+          "label": "eds2",
+          "at": "2026-11-24T15:40:15.646Z",
+          "verdict": "fail",
+          "kind": "first"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-24T15-43-03-765Z",
+          "at": "2026-11-24T15:44:16.998Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-24T15-49-24-737Z",
+          "at": "2026-11-24T15:50:38.519Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "published": {
+      "rounds": [
+        {
+          "label": "pub1",
+          "at": "2026-11-24T15:48:03.967Z",
+          "verdict": "fail",
+          "kind": "first"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

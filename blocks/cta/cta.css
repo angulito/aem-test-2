@@ -1,0 +1,63 @@
+/* cta — prototype section.cta (.cta__card / .cta__bg / .cta__shade / .cta__body) */
+.cta .cta-card {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 28rem;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+.cta .cta-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.cta .cta-bg picture {
+  display: block;
+  height: 100%;
+}
+
+.cta .cta-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cta .cta-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(to top, rgb(0 0 0 / 70%) 0%, transparent 60%);
+}
+
+.cta .cta-body {
+  position: relative;
+  z-index: 2;
+  max-width: 42rem;
+  padding: var(--space-3xl);
+}
+
+.cta .cta-headline :is(h1, h2, h3) {
+  font-size: var(--text-5xl);
+  letter-spacing: -0.02em;
+}
+
+.cta .cta-lede {
+  margin-top: var(--space-md);
+  font-size: var(--text-lg);
+  line-height: var(--leading-normal);
+}
+
+.cta .actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
+}
+
+@media (width >= 768px) {
+  .cta .actions {
+    flex-flow: row wrap;
+  }
+}

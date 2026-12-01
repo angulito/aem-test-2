@@ -1,0 +1,294 @@
+{
+ "tool": "chrome-explore",
+ "url": "http://localhost:8791/index-proposed.html",
+ "at": "2026-11-24T15:04:44.713Z",
+ "shots": "stardust/.work/chrome/header-build-prototype",
+ "widths": {
+  "360": {
+   "root": "body>div",
+   "controls": [
+    {
+     "name": "Fashion Blog",
+     "key": "fashion blog",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div>div>div>a",
+     "href": "http://localhost:8791/",
+     "expanded": null,
+     "rect": [
+      16,
+      25,
+      182,
+      32
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Subscribe",
+     "key": "subscribe",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>div>div>div>div>a",
+     "expanded": null,
+     "rect": [
+      208,
+      16,
+      95,
+      50
+     ],
+     "actions": {
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Toggle navigation",
+     "key": "toggle navigation",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#nav-toggle",
+     "expanded": "false",
+     "rect": [
+      312,
+      25,
+      32,
+      32
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "About",
+          "href": "http://localhost:8791/fashion-trends-of-the-season"
+         },
+         {
+          "text": "Blog",
+          "href": "http://localhost:8791/blog"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         16,
+         126,
+         328,
+         85
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-001-Toggle-navigation-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "About",
+          "href": "http://localhost:8791/fashion-trends-of-the-season"
+         },
+         {
+          "text": "Blog",
+          "href": "http://localhost:8791/blog"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         16,
+         126,
+         328,
+         85
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-002-Toggle-navigation-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null,
+      "toggle": true
+     },
+     "children": []
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 83,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 83,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 83,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 83,
+     "position": "sticky",
+     "inView": true
+    }
+   ],
+   "states": 2,
+   "truncated": null,
+   "loads": 1,
+   "requests": 25,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>div",
+   "controls": [
+    {
+     "name": "Fashion Blog",
+     "key": "fashion blog",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div>div>div>a",
+     "href": "http://localhost:8791/",
+     "expanded": null,
+     "rect": [
+      144,
+      25,
+      182,
+      32
+     ],
+     "actions": {}
+    },
+    {
+     "name": "About",
+     "key": "about",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav-menu>ul>li:nth-of-type(2)>a",
+     "href": "http://localhost:8791/fashion-trends-of-the-season",
+     "expanded": null,
+     "rect": [
+      684,
+      22,
+      65,
+      38
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Blog",
+     "key": "blog",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav-menu>ul>li:nth-of-type(3)>a",
+     "href": "http://localhost:8791/blog",
+     "expanded": null,
+     "rect": [
+      757,
+      22,
+      53,
+      38
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Subscribe",
+     "key": "subscribe",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>div>div>div>div>a",
+     "expanded": null,
+     "rect": [
+      1177,
+      16,
+      119,
+      50
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 83,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 83,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 83,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 83,
+     "position": "sticky",
+     "inView": true
+    }
+   ],
+   "states": 0,
+   "truncated": null,
+   "loads": 1,
+   "requests": 25,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": null
+}

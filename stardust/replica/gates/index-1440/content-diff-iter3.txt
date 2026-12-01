@@ -1,0 +1,17 @@
+[live-session] waiting to pace live navigations to www.wknd-trendsetters.site (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 66 ms
+
+Content diff @ 1440px (profile "generic", roots: #main-content, header, footer)
+root "#main-content"
+  source: 61 text nodes — 10 headings, 4 eyebrows, 5 CTAs, 42 body; 25 img
+  build: 61 text nodes — 10 headings, 4 eyebrows, 5 CTAs, 42 body; 25 img
+  editable texts (outermost h*/p/ul/ol): source 23 / build 23
+  attributes (placeholder/aria-label/title): source 1 / build 1; icons: source 9 / build 9
+root "header": absent on both sides (no <header> / [role="banner"] outside the main root(s)) — not compared
+root "footer"
+  source: 19 text nodes — 3 headings, 0 eyebrows, 16 CTAs, 0 body; 0 img
+  build: 19 text nodes — 3 headings, 0 eyebrows, 16 CTAs, 0 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 9 / build 9; icons: source 6 / build 6
+
+Findings: none — content + roles match
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0

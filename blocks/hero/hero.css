@@ -1,37 +1,52 @@
-.hero-container .hero-wrapper {
-  max-width: unset;
-  padding: 0;
+/* hero — prototype header.hero (.hero__grid / .hero__copy / .hero__media) */
+.hero .hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3xl);
+  align-items: center;
 }
 
-.hero {
-  position: relative;
-  padding: 40px 24px;
-  min-height: 300px;
+.hero .hero-lede {
+  margin-top: var(--space-lg);
+  font-size: var(--text-lg);
+  line-height: var(--leading-normal);
 }
 
-.hero h1 {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-  color: var(--background-color);
+.hero .actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
 }
 
-.hero picture {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  object-fit: cover;
-  box-sizing: border-box;
+.hero .hero-media {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xs);
 }
 
-.hero img {
-  object-fit: cover;
-  width: 100%;
+.hero .hero-image picture {
+  display: block;
   height: 100%;
 }
 
-@media (width >= 900px) {
-  .hero {
-    padding: 40px 32px;
+.hero .hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+  aspect-ratio: 3 / 2;
+}
+
+@media (width >= 768px) {
+  .hero .actions {
+    flex-flow: row wrap;
+  }
+}
+
+@media (width >= 992px) {
+  .hero .hero-grid,
+  .hero .hero-media {
+    grid-template-columns: repeat(2, 1fr);
   }
 }

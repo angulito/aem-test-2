@@ -1,0 +1,2827 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-24T14:47:59.819Z",
+    "script": "style-census.mjs",
+    "readArtifacts": [
+      "https://www.wknd-trendsetters.site/"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "userAgent": "browser-default",
+    "synthesizedInputs": [],
+    "failed": []
+  },
+  "pages": {
+    "https://www.wknd-trendsetters.site/": {
+      "360": {
+        "title": "WKND Trendsetters - Fresh Looks, Bold Stories, Real Life",
+        "viewport": {
+          "width": 360,
+          "height": 900
+        },
+        "elements": {
+          "total": 473,
+          "visible": 272
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Fresh looks, bold stories, real life",
+            "selector": "header > div > div > div:nth-of-type(1) > h1",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "30.8px",
+            "letterSpacing": "-0.56px",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Fresh looks, bold moves, real stories",
+            "selector": "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "lineHeight": "26.4px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Style in every snapshot",
+            "selector": "#main-content > section:nth-of-type(2) > div > div:nth-of-type(1) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "lineHeight": "26.4px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Latest articles",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(1) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "lineHeight": "26.4px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Tennis style, redefined",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(1) > div:nth-of-type(2) > h3",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "19.8px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Sunkissed and effortless",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(2) > div:nth-of-type(2) > h3",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "19.8px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Party fits that pop",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(3) > div:nth-of-type(2) > h3",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "19.8px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Game on, style up",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(4) > div:nth-of-type(2) > h3",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "19.8px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Got questions? We've got answers.",
+            "selector": "#main-content > section:nth-of-type(5) > div > div > div:nth-of-type(1) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "lineHeight": "26.4px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Fresh looks, bold stories, real life",
+            "selector": "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(2) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "30.8px",
+            "letterSpacing": "-0.56px",
+            "textTransform": "uppercase",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h2",
+            "text": "Trends",
+            "selector": "nav > ul > li:nth-of-type(1) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "15.4px",
+            "letterSpacing": "0.7px",
+            "textTransform": "uppercase",
+            "color": "rgb(153, 153, 153)"
+          },
+          {
+            "tag": "h2",
+            "text": "Inspire",
+            "selector": "nav > ul > li:nth-of-type(1) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "15.4px",
+            "letterSpacing": "0.7px",
+            "textTransform": "uppercase",
+            "color": "rgb(153, 153, 153)"
+          },
+          {
+            "tag": "h2",
+            "text": "Explore",
+            "selector": "nav > ul > li:nth-of-type(1) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "15.4px",
+            "letterSpacing": "0.7px",
+            "textTransform": "uppercase",
+            "color": "rgb(153, 153, 153)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Dive into our latest style adventures—s…",
+            "selector": "header > div > div > div:nth-of-type(1) > p",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "Peek the latest looks in action",
+            "selector": "#main-content > section:nth-of-type(2) > div > div:nth-of-type(1) > p",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "“Wearing new brands makes every day fee…",
+            "selector": "#tabpanel-0 > div > div:nth-of-type(2) > p",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "32px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "Fresh looks, bold moves",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(1) > p",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "Fashion FAQs, answered fast",
+            "selector": "#main-content > section:nth-of-type(5) > div > div > div:nth-of-type(1) > p",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "Dive into our latest case study: see ho…",
+            "selector": "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(2) > p",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Skip to main content",
+            "selector": "body > a",
+            "count": 1,
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderRadius": "0px 0px 8px 8px",
+            "padding": "8px 16px",
+            "border": "0px none rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "boxShadow": "none",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": null
+          },
+          {
+            "text": "Subscribe",
+            "selector": "body > div > div > div > div > div > a",
+            "count": 2,
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderRadius": "9999px",
+            "padding": "12px 24px",
+            "border": "2px solid rgb(0, 0, 0)",
+            "borderColor": "rgb(0, 0, 0)",
+            "boxShadow": "rgb(0, 0, 0) 4px 4px 0px 0px",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": {
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(0, 0, 0)",
+              "boxShadow": "rgb(0, 0, 0) 6px 6px 0px 0px",
+              "changed": true
+            }
+          },
+          {
+            "text": "All stories",
+            "selector": "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)",
+            "count": 1,
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "borderRadius": "9999px",
+            "padding": "12px 24px",
+            "border": "2px solid rgb(0, 0, 0)",
+            "borderColor": "rgb(0, 0, 0)",
+            "boxShadow": "rgb(0, 0, 0) 4px 4px 0px 0px",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": {
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "boxShadow": "rgb(0, 0, 0) 6px 6px 0px 0px",
+              "changed": true
+            }
+          },
+          {
+            "text": "Alex Rivera Streetwear Enthusiast",
+            "selector": "#tab-0",
+            "count": 1,
+            "backgroundColor": "rgb(245, 245, 245)",
+            "color": "rgb(0, 0, 0)",
+            "borderRadius": "16px",
+            "padding": "16px",
+            "border": "1px solid rgb(0, 0, 0)",
+            "borderColor": "rgb(0, 0, 0)",
+            "boxShadow": "none",
+            "fontFamily": "Arial",
+            "fontSize": "13.3333px",
+            "fontWeight": "400",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": {
+              "backgroundColor": "rgb(245, 245, 245)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "changed": false
+            }
+          },
+          {
+            "text": "Taylor Kim Casual Style Blogger",
+            "selector": "#tab-1",
+            "count": 3,
+            "backgroundColor": "rgb(239, 239, 239)",
+            "color": "rgb(0, 0, 0)",
+            "borderRadius": "16px",
+            "padding": "16px",
+            "border": "1px solid rgb(232, 232, 232)",
+            "borderColor": "rgb(232, 232, 232)",
+            "boxShadow": "none",
+            "fontFamily": "Arial",
+            "fontSize": "13.3333px",
+            "fontWeight": "400",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": null
+          },
+          {
+            "text": "See more",
+            "selector": "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(2) > div > a",
+            "count": 1,
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "borderRadius": "9999px",
+            "padding": "12px 24px",
+            "border": "2px solid rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "boxShadow": "rgba(255, 255, 255, 0.3) 4px 4px 0px 0px",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": null
+          }
+        ],
+        "links": [
+          {
+            "text": "Home",
+            "selector": "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)",
+            "count": 1,
+            "color": "rgb(0, 0, 0)",
+            "textDecoration": "none",
+            "fontWeight": "500",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Case studies",
+            "selector": "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(2)",
+            "count": 1,
+            "color": "rgb(102, 102, 102)",
+            "textDecoration": "none",
+            "fontWeight": "500",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(102, 102, 102)",
+              "borderColor": "rgb(102, 102, 102)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Casual Cool May 12 Tennis style, redefi…",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+            "count": 4,
+            "color": "rgb(0, 0, 0)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(232, 232, 232)",
+              "boxShadow": "rgba(0, 0, 0, 0.1) 0px 8px 24px 0px",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 83,
+              "w": 360,
+              "h": 1244
+            },
+            "backgroundColor": "rgb(245, 245, 245)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "64px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 16,
+              "y": 9276,
+              "w": 328,
+              "h": 207
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 16,
+              "y": 9531,
+              "w": 328,
+              "h": 207
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 16,
+              "y": 9787,
+              "w": 328,
+              "h": 207
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main",
+            "selector": "#main-content",
+            "rect": {
+              "x": 0,
+              "y": 83,
+              "w": 360,
+              "h": 8953
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 9036,
+              "w": 360,
+              "h": 1038
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "80px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "rect": {
+              "x": 0,
+              "y": 1328,
+              "w": 360,
+              "h": 576
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "64px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "rect": {
+              "x": 0,
+              "y": 1904,
+              "w": 360,
+              "h": 2994
+            },
+            "backgroundColor": "rgb(245, 245, 245)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "64px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "rect": {
+              "x": 0,
+              "y": 4898,
+              "w": 360,
+              "h": 1032
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "64px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "rect": {
+              "x": 0,
+              "y": 5929,
+              "w": 360,
+              "h": 1598
+            },
+            "backgroundColor": "rgb(245, 245, 245)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "64px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 18,
+            "area": 1851856,
+            "sources": [
+              "header > div > div > div:nth-of-type(2) > img:nth-of-type(1)",
+              "header > div > div > div:nth-of-type(2) > img:nth-of-type(2)",
+              "header > div > div > div:nth-of-type(2) > img:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "9999px",
+            "count": 17,
+            "area": 76502,
+            "sources": [
+              "body > div > div > div > div > div > a",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(1)",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "16px",
+            "count": 8,
+            "area": 248748,
+            "sources": [
+              "#tab-0",
+              "#tab-1",
+              "#tab-2"
+            ]
+          },
+          {
+            "value": "0px 0px 8px 8px",
+            "count": 1,
+            "area": 6430,
+            "sources": [
+              "body > a"
+            ]
+          }
+        ],
+        "shadows": [
+          {
+            "value": "rgb(0, 0, 0) 4px 4px 0px 0px",
+            "count": 3,
+            "sources": [
+              "body > div > div > div > div > div > a",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(1)",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgba(255, 255, 255, 0.3) 4px 4px 0px 0px",
+            "count": 1,
+            "sources": [
+              "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(2) > div > a"
+            ]
+          }
+        ],
+        "gradients": [
+          {
+            "value": "linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 60%)",
+            "count": 1,
+            "area": 200326,
+            "sources": [
+              "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(1)"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 5,
+            "area": 668582,
+            "sources": [
+              "body > a",
+              "body > div > div > div > div > div > a",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(64, 64, 64)",
+            "count": 5,
+            "area": 6480,
+            "sources": [
+              "footer > div > div > div > ul > li:nth-of-type(1) > a",
+              "footer > div > div > div > ul > li:nth-of-type(2) > a",
+              "footer > div > div > div > ul > li:nth-of-type(3) > a"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 4,
+            "area": 3683245,
+            "sources": [
+              "body",
+              "body > div",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(245, 245, 245)",
+            "count": 4,
+            "area": 2127721,
+            "sources": [
+              "header",
+              "#main-content > section:nth-of-type(2)",
+              "#tab-0"
+            ]
+          },
+          {
+            "value": "rgb(244, 254, 139)",
+            "count": 4,
+            "area": 11689,
+            "sources": [
+              "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(1) > div:nth-of-type(2) > div > span:nth-of-type(1)",
+              "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(2) > div:nth-of-type(2) > div > span:nth-of-type(1)",
+              "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(3) > div:nth-of-type(2) > div > span:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(239, 239, 239)",
+            "count": 3,
+            "area": 80688,
+            "sources": [
+              "#tab-1",
+              "#tab-2",
+              "#tab-3"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 37,
+            "sources": [
+              "body > div > div > div > a > div:nth-of-type(2)",
+              "header > div > div > div:nth-of-type(1) > h1",
+              "header > div > div > div:nth-of-type(1) > p"
+            ]
+          },
+          {
+            "value": "rgb(153, 153, 153)",
+            "count": 18,
+            "sources": [
+              "nav > ul > li:nth-of-type(1) > h2",
+              "nav > ul > li:nth-of-type(2) > a > div",
+              "nav > ul > li:nth-of-type(3) > a > div"
+            ]
+          },
+          {
+            "value": "rgb(102, 102, 102)",
+            "count": 9,
+            "sources": [
+              "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(2)",
+              "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+              "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 6,
+            "sources": [
+              "body > a",
+              "body > div > div > div > div > div > a > div",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(64, 64, 64)",
+            "count": 4,
+            "sources": [
+              "#main-content > section:nth-of-type(5) > div > div > div:nth-of-type(2) > details:nth-of-type(1) > div > p",
+              "#main-content > section:nth-of-type(5) > div > div > div:nth-of-type(2) > details:nth-of-type(2) > div > p",
+              "#main-content > section:nth-of-type(5) > div > div > div:nth-of-type(2) > details:nth-of-type(3) > div > p"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(232, 232, 232)",
+            "count": 12,
+            "sources": [
+              "body > div",
+              "#tab-1",
+              "#tab-2"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 4,
+            "sources": [
+              "body > div > div > div > div > div > a",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(1)",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 1,
+            "sources": [
+              "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(2) > div > a"
+            ]
+          }
+        ],
+        "customProps": {
+          "--color-white": {
+            "declared": "#ffffff",
+            "computed": "#ffffff"
+          },
+          "--color-black": {
+            "declared": "#000000",
+            "computed": "#000000"
+          },
+          "--color-yellow": {
+            "declared": "#f4fe8b",
+            "computed": "#f4fe8b"
+          },
+          "--color-lavender": {
+            "declared": "#cbd4ff",
+            "computed": "#cbd4ff"
+          },
+          "--color-purple": {
+            "declared": "#f4e5fc",
+            "computed": "#f4e5fc"
+          },
+          "--color-gray-100": {
+            "declared": "#f5f5f5",
+            "computed": "#f5f5f5"
+          },
+          "--color-gray-200": {
+            "declared": "#e8e8e8",
+            "computed": "#e8e8e8"
+          },
+          "--color-gray-300": {
+            "declared": "#d4d4d4",
+            "computed": "#d4d4d4"
+          },
+          "--color-gray-500": {
+            "declared": "#666666",
+            "computed": "#666666"
+          },
+          "--color-gray-700": {
+            "declared": "#404040",
+            "computed": "#404040"
+          },
+          "--color-gray-900": {
+            "declared": "#171717",
+            "computed": "#171717"
+          },
+          "--font-heading": {
+            "declared": "\"Syncopate\", sans-serif",
+            "computed": "\"Syncopate\", sans-serif"
+          },
+          "--font-body": {
+            "declared": "\"Instrument Sans\", sans-serif",
+            "computed": "\"Instrument Sans\", sans-serif"
+          },
+          "--text-xs": {
+            "declared": ".75rem",
+            "computed": ".75rem"
+          },
+          "--text-sm": {
+            "declared": ".875rem",
+            "computed": ".875rem"
+          },
+          "--text-base": {
+            "declared": "1rem",
+            "computed": "1rem"
+          },
+          "--text-lg": {
+            "declared": "1.125rem",
+            "computed": "1.125rem"
+          },
+          "--text-xl": {
+            "declared": "1.25rem",
+            "computed": "1.25rem"
+          },
+          "--text-2xl": {
+            "declared": "1.5rem",
+            "computed": "1.5rem"
+          },
+          "--text-3xl": {
+            "declared": "1.375rem",
+            "computed": "1.375rem"
+          },
+          "--text-4xl": {
+            "declared": "1.5rem",
+            "computed": "1.5rem"
+          },
+          "--text-5xl": {
+            "declared": "1.75rem",
+            "computed": "1.75rem"
+          },
+          "--leading-tight": {
+            "declared": "1.1",
+            "computed": "1.1"
+          },
+          "--leading-snug": {
+            "declared": "1.3",
+            "computed": "1.3"
+          },
+          "--leading-normal": {
+            "declared": "1.6",
+            "computed": "1.6"
+          },
+          "--space-xxs": {
+            "declared": ".25rem",
+            "computed": ".25rem"
+          },
+          "--space-xs": {
+            "declared": ".5rem",
+            "computed": ".5rem"
+          },
+          "--space-sm": {
+            "declared": ".75rem",
+            "computed": ".75rem"
+          },
+          "--space-md": {
+            "declared": "1rem",
+            "computed": "1rem"
+          },
+          "--space-lg": {
+            "declared": "1.5rem",
+            "computed": "1.5rem"
+          },
+          "--space-xl": {
+            "declared": "2rem",
+            "computed": "2rem"
+          },
+          "--space-2xl": {
+            "declared": "3rem",
+            "computed": "3rem"
+          },
+          "--space-3xl": {
+            "declared": "4rem",
+            "computed": "4rem"
+          },
+          "--space-4xl": {
+            "declared": "5rem",
+            "computed": "5rem"
+          },
+          "--space-5xl": {
+            "declared": "8rem",
+            "computed": "8rem"
+          },
+          "--container-max": {
+            "declared": "1200px",
+            "computed": "1200px"
+          },
+          "--container-padding": {
+            "declared": "1rem",
+            "computed": "1rem"
+          },
+          "--radius-sm": {
+            "declared": ".375rem",
+            "computed": ".375rem"
+          },
+          "--radius-md": {
+            "declared": ".5rem",
+            "computed": ".5rem"
+          },
+          "--radius-lg": {
+            "declared": "1rem",
+            "computed": "1rem"
+          },
+          "--radius-card": {
+            "declared": "1.25rem",
+            "computed": "1.25rem"
+          },
+          "--radius-full": {
+            "declared": "9999px",
+            "computed": "9999px"
+          },
+          "--shadow-button": {
+            "declared": "4px 4px 0 0 var(--color-black)",
+            "computed": "4px 4px 0 0 #000000"
+          },
+          "--shadow-card": {
+            "declared": "0 2px 8px rgba(0, 0, 0, .08)",
+            "computed": "0 2px 8px rgba(0, 0, 0, .08)"
+          },
+          "--transition-fast": {
+            "declared": ".15s ease",
+            "computed": ".15s ease"
+          },
+          "--transition-normal": {
+            "declared": ".3s ease",
+            "computed": ".3s ease"
+          },
+          "--focus-ring-color": {
+            "declared": "var(--color-black)",
+            "computed": "#000000"
+          },
+          "--focus-ring-width": {
+            "declared": "2px",
+            "computed": "2px"
+          },
+          "--focus-ring-offset": {
+            "declared": "2px",
+            "computed": "2px"
+          },
+          "--icon-xs": {
+            "declared": ".75rem",
+            "computed": ".75rem"
+          },
+          "--icon-sm": {
+            "declared": "1rem",
+            "computed": "1rem"
+          },
+          "--icon-md": {
+            "declared": "1.5rem",
+            "computed": "1.5rem"
+          },
+          "--icon-lg": {
+            "declared": "2rem",
+            "computed": "2rem"
+          },
+          "--icon-xl": {
+            "declared": "3rem",
+            "computed": "3rem"
+          }
+        },
+        "fonts": [
+          {
+            "family": "Instrument Sans",
+            "weight": "400 700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Syncopate",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Syncopate",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "logoCandidates": [
+          {
+            "tag": "img",
+            "selector": "header > div > div > div:nth-of-type(2) > img:nth-of-type(1)",
+            "src": "https://www.wknd-trendsetters.site/images/hero-hiphop-dance.avif",
+            "inlineSvg": false,
+            "alt": "Hip-hop dance style",
+            "ariaLabel": null,
+            "class": "cover-image",
+            "id": null,
+            "href": null,
+            "inHomeLink": false,
+            "rect": {
+              "x": 16,
+              "y": 592,
+              "w": 328,
+              "h": 219
+            }
+          },
+          {
+            "tag": "img",
+            "selector": "header > div > div > div:nth-of-type(2) > img:nth-of-type(2)",
+            "src": "https://www.wknd-trendsetters.site/images/hero-family-vacation.avif",
+            "inlineSvg": false,
+            "alt": "Family on vacation",
+            "ariaLabel": null,
+            "class": "cover-image",
+            "id": null,
+            "href": null,
+            "inHomeLink": false,
+            "rect": {
+              "x": 16,
+              "y": 818,
+              "w": 328,
+              "h": 219
+            }
+          },
+          {
+            "tag": "img",
+            "selector": "header > div > div > div:nth-of-type(2) > img:nth-of-type(3)",
+            "src": "https://www.wknd-trendsetters.site/images/hero-music-concert.avif",
+            "inlineSvg": false,
+            "alt": "Music fans at concert",
+            "ariaLabel": null,
+            "class": "cover-image",
+            "id": null,
+            "href": null,
+            "inHomeLink": false,
+            "rect": {
+              "x": 16,
+              "y": 1045,
+              "w": 328,
+              "h": 219
+            }
+          }
+        ],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://www.wknd-trendsetters.site/"
+      },
+      "1440": {
+        "title": "WKND Trendsetters - Fresh Looks, Bold Stories, Real Life",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "elements": {
+          "total": 473,
+          "visible": 287
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Fresh looks, bold stories, real life",
+            "selector": "header > div > div > div:nth-of-type(1) > h1",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "56px",
+            "fontWeight": "700",
+            "lineHeight": "61.6px",
+            "letterSpacing": "-1.12px",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Fresh looks, bold moves, real stories",
+            "selector": "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "44px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Style in every snapshot",
+            "selector": "#main-content > section:nth-of-type(2) > div > div:nth-of-type(1) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "44px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Latest articles",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(1) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "44px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Tennis style, redefined",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(1) > div:nth-of-type(2) > h3",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "19.8px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Sunkissed and effortless",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(2) > div:nth-of-type(2) > h3",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "19.8px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Party fits that pop",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(3) > div:nth-of-type(2) > h3",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "19.8px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Game on, style up",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(4) > div:nth-of-type(2) > h3",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "19.8px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Got questions? We've got answers.",
+            "selector": "#main-content > section:nth-of-type(5) > div > div > div:nth-of-type(1) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "44px",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Fresh looks, bold stories, real life",
+            "selector": "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(2) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "56px",
+            "fontWeight": "700",
+            "lineHeight": "61.6px",
+            "letterSpacing": "-1.12px",
+            "textTransform": "uppercase",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h2",
+            "text": "Trends",
+            "selector": "nav > ul > li:nth-of-type(1) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "15.4px",
+            "letterSpacing": "0.7px",
+            "textTransform": "uppercase",
+            "color": "rgb(153, 153, 153)"
+          },
+          {
+            "tag": "h2",
+            "text": "Inspire",
+            "selector": "nav > ul > li:nth-of-type(1) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "15.4px",
+            "letterSpacing": "0.7px",
+            "textTransform": "uppercase",
+            "color": "rgb(153, 153, 153)"
+          },
+          {
+            "tag": "h2",
+            "text": "Explore",
+            "selector": "nav > ul > li:nth-of-type(1) > h2",
+            "fontFamily": "Syncopate, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "15.4px",
+            "letterSpacing": "0.7px",
+            "textTransform": "uppercase",
+            "color": "rgb(153, 153, 153)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Dive into our latest style adventures—s…",
+            "selector": "header > div > div > div:nth-of-type(1) > p",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "Peek the latest looks in action",
+            "selector": "#main-content > section:nth-of-type(2) > div > div:nth-of-type(1) > p",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "“Wearing new brands makes every day fee…",
+            "selector": "#tabpanel-0 > div > div:nth-of-type(2) > p",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "32px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "Fresh looks, bold moves",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(1) > p",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "Fashion FAQs, answered fast",
+            "selector": "#main-content > section:nth-of-type(5) > div > div > div:nth-of-type(1) > p",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "Dive into our latest case study: see ho…",
+            "selector": "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(2) > p",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Skip to main content",
+            "selector": "body > a",
+            "count": 1,
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderRadius": "0px 0px 8px 8px",
+            "padding": "8px 16px",
+            "border": "0px none rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "boxShadow": "none",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": null
+          },
+          {
+            "text": "Subscribe",
+            "selector": "body > div > div > div > div > div > a",
+            "count": 2,
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderRadius": "9999px",
+            "padding": "12px 24px",
+            "border": "2px solid rgb(0, 0, 0)",
+            "borderColor": "rgb(0, 0, 0)",
+            "boxShadow": "rgb(0, 0, 0) 4px 4px 0px 0px",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": {
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(0, 0, 0)",
+              "boxShadow": "rgb(0, 0, 0) 6px 6px 0px 0px",
+              "changed": true
+            }
+          },
+          {
+            "text": "All stories",
+            "selector": "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)",
+            "count": 1,
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "borderRadius": "9999px",
+            "padding": "12px 24px",
+            "border": "2px solid rgb(0, 0, 0)",
+            "borderColor": "rgb(0, 0, 0)",
+            "boxShadow": "rgb(0, 0, 0) 4px 4px 0px 0px",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": {
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "boxShadow": "rgb(0, 0, 0) 6px 6px 0px 0px",
+              "changed": true
+            }
+          },
+          {
+            "text": "Alex Rivera Streetwear Enthusiast",
+            "selector": "#tab-0",
+            "count": 1,
+            "backgroundColor": "rgb(245, 245, 245)",
+            "color": "rgb(0, 0, 0)",
+            "borderRadius": "16px",
+            "padding": "16px",
+            "border": "1px solid rgb(0, 0, 0)",
+            "borderColor": "rgb(0, 0, 0)",
+            "boxShadow": "none",
+            "fontFamily": "Arial",
+            "fontSize": "13.3333px",
+            "fontWeight": "400",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": {
+              "backgroundColor": "rgb(245, 245, 245)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "changed": false
+            }
+          },
+          {
+            "text": "Taylor Kim Casual Style Blogger",
+            "selector": "#tab-1",
+            "count": 3,
+            "backgroundColor": "rgb(239, 239, 239)",
+            "color": "rgb(0, 0, 0)",
+            "borderRadius": "16px",
+            "padding": "16px",
+            "border": "1px solid rgb(232, 232, 232)",
+            "borderColor": "rgb(232, 232, 232)",
+            "boxShadow": "none",
+            "fontFamily": "Arial",
+            "fontSize": "13.3333px",
+            "fontWeight": "400",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": null
+          },
+          {
+            "text": "See more",
+            "selector": "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(2) > div > a",
+            "count": 1,
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "borderRadius": "9999px",
+            "padding": "12px 24px",
+            "border": "2px solid rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "boxShadow": "rgba(255, 255, 255, 0.3) 4px 4px 0px 0px",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": null
+          }
+        ],
+        "links": [
+          {
+            "text": "Home",
+            "selector": "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)",
+            "count": 1,
+            "color": "rgb(0, 0, 0)",
+            "textDecoration": "none",
+            "fontWeight": "500",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Case studies",
+            "selector": "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(2)",
+            "count": 1,
+            "color": "rgb(102, 102, 102)",
+            "textDecoration": "none",
+            "fontWeight": "500",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(102, 102, 102)",
+              "borderColor": "rgb(102, 102, 102)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Casual Cool May 12 Tennis style, redefi…",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+            "count": 4,
+            "color": "rgb(0, 0, 0)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(232, 232, 232)",
+              "boxShadow": "rgba(0, 0, 0, 0.1) 0px 8px 24px 0px",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 83,
+              "w": 1440,
+              "h": 666
+            },
+            "backgroundColor": "rgb(245, 245, 245)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "128px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "#nav-menu",
+            "rect": {
+              "x": 592,
+              "y": 22,
+              "w": 320,
+              "h": 38
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 444,
+              "y": 5380,
+              "w": 252,
+              "h": 207
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 744,
+              "y": 5380,
+              "w": 252,
+              "h": 207
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 1044,
+              "y": 5380,
+              "w": 252,
+              "h": 207
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main",
+            "selector": "#main-content",
+            "rect": {
+              "x": 0,
+              "y": 83,
+              "w": 1440,
+              "h": 5216
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 5300,
+              "w": 1440,
+              "h": 367
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "80px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "rect": {
+              "x": 0,
+              "y": 750,
+              "w": 1440,
+              "h": 632
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "128px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "rect": {
+              "x": 0,
+              "y": 1382,
+              "w": 1440,
+              "h": 1039
+            },
+            "backgroundColor": "rgb(245, 245, 245)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "128px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "rect": {
+              "x": 0,
+              "y": 2421,
+              "w": 1440,
+              "h": 764
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "128px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "rect": {
+              "x": 0,
+              "y": 3185,
+              "w": 1440,
+              "h": 705
+            },
+            "backgroundColor": "rgb(245, 245, 245)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "128px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Instrument Sans\", sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 18,
+            "area": 2195784,
+            "sources": [
+              "header > div > div > div:nth-of-type(2) > img:nth-of-type(1)",
+              "header > div > div > div:nth-of-type(2) > img:nth-of-type(2)",
+              "header > div > div > div:nth-of-type(2) > img:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "9999px",
+            "count": 17,
+            "area": 50578,
+            "sources": [
+              "body > div > div > div > div > div > a",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(1)",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "16px",
+            "count": 8,
+            "area": 261992,
+            "sources": [
+              "#tab-0",
+              "#tab-1",
+              "#tab-2"
+            ]
+          },
+          {
+            "value": "8px",
+            "count": 4,
+            "area": 11376,
+            "sources": [
+              "#nav-menu > ul > li:nth-of-type(1) > a",
+              "#nav-menu > ul > li:nth-of-type(2) > a",
+              "#nav-menu > ul > li:nth-of-type(3) > a"
+            ]
+          },
+          {
+            "value": "0px 0px 8px 8px",
+            "count": 1,
+            "area": 6430,
+            "sources": [
+              "body > a"
+            ]
+          }
+        ],
+        "shadows": [
+          {
+            "value": "rgb(0, 0, 0) 4px 4px 0px 0px",
+            "count": 3,
+            "sources": [
+              "body > div > div > div > div > div > a",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(1)",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgba(255, 255, 255, 0.3) 4px 4px 0px 0px",
+            "count": 1,
+            "sources": [
+              "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(2) > div > a"
+            ]
+          }
+        ],
+        "gradients": [
+          {
+            "value": "linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 60%)",
+            "count": 1,
+            "area": 644148,
+            "sources": [
+              "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(1)"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 5,
+            "area": 1720763,
+            "sources": [
+              "body > a",
+              "body > div > div > div > div > div > a",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(64, 64, 64)",
+            "count": 5,
+            "area": 6480,
+            "sources": [
+              "footer > div > div > div > ul > li:nth-of-type(1) > a",
+              "footer > div > div > div > ul > li:nth-of-type(2) > a",
+              "footer > div > div > div > ul > li:nth-of-type(3) > a"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 4,
+            "area": 8292313,
+            "sources": [
+              "body",
+              "body > div",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(245, 245, 245)",
+            "count": 4,
+            "area": 3493011,
+            "sources": [
+              "header",
+              "#main-content > section:nth-of-type(2)",
+              "#tab-0"
+            ]
+          },
+          {
+            "value": "rgb(244, 254, 139)",
+            "count": 4,
+            "area": 11689,
+            "sources": [
+              "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(1) > div:nth-of-type(2) > div > span:nth-of-type(1)",
+              "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(2) > div:nth-of-type(2) > div > span:nth-of-type(1)",
+              "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(3) > div:nth-of-type(2) > div > span:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(239, 239, 239)",
+            "count": 3,
+            "area": 67896,
+            "sources": [
+              "#tab-1",
+              "#tab-2",
+              "#tab-3"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 41,
+            "sources": [
+              "body > div > div > div > a > div:nth-of-type(2)",
+              "#nav-menu > ul > li:nth-of-type(1) > a > div:nth-of-type(1)",
+              "#nav-menu > ul > li:nth-of-type(2) > a > div"
+            ]
+          },
+          {
+            "value": "rgb(153, 153, 153)",
+            "count": 18,
+            "sources": [
+              "nav > ul > li:nth-of-type(1) > h2",
+              "nav > ul > li:nth-of-type(2) > a > div",
+              "nav > ul > li:nth-of-type(3) > a > div"
+            ]
+          },
+          {
+            "value": "rgb(102, 102, 102)",
+            "count": 9,
+            "sources": [
+              "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(2)",
+              "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+              "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 6,
+            "sources": [
+              "body > a",
+              "body > div > div > div > div > div > a > div",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(64, 64, 64)",
+            "count": 4,
+            "sources": [
+              "#main-content > section:nth-of-type(5) > div > div > div:nth-of-type(2) > details:nth-of-type(1) > div > p",
+              "#main-content > section:nth-of-type(5) > div > div > div:nth-of-type(2) > details:nth-of-type(2) > div > p",
+              "#main-content > section:nth-of-type(5) > div > div > div:nth-of-type(2) > details:nth-of-type(3) > div > p"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(232, 232, 232)",
+            "count": 12,
+            "sources": [
+              "body > div",
+              "#tab-1",
+              "#tab-2"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 4,
+            "sources": [
+              "body > div > div > div > div > div > a",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(1)",
+              "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 1,
+            "sources": [
+              "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(2) > div > a"
+            ]
+          }
+        ],
+        "customProps": {
+          "--color-white": {
+            "declared": "#ffffff",
+            "computed": "#ffffff"
+          },
+          "--color-black": {
+            "declared": "#000000",
+            "computed": "#000000"
+          },
+          "--color-yellow": {
+            "declared": "#f4fe8b",
+            "computed": "#f4fe8b"
+          },
+          "--color-lavender": {
+            "declared": "#cbd4ff",
+            "computed": "#cbd4ff"
+          },
+          "--color-purple": {
+            "declared": "#f4e5fc",
+            "computed": "#f4e5fc"
+          },
+          "--color-gray-100": {
+            "declared": "#f5f5f5",
+            "computed": "#f5f5f5"
+          },
+          "--color-gray-200": {
+            "declared": "#e8e8e8",
+            "computed": "#e8e8e8"
+          },
+          "--color-gray-300": {
+            "declared": "#d4d4d4",
+            "computed": "#d4d4d4"
+          },
+          "--color-gray-500": {
+            "declared": "#666666",
+            "computed": "#666666"
+          },
+          "--color-gray-700": {
+            "declared": "#404040",
+            "computed": "#404040"
+          },
+          "--color-gray-900": {
+            "declared": "#171717",
+            "computed": "#171717"
+          },
+          "--font-heading": {
+            "declared": "\"Syncopate\", sans-serif",
+            "computed": "\"Syncopate\", sans-serif"
+          },
+          "--font-body": {
+            "declared": "\"Instrument Sans\", sans-serif",
+            "computed": "\"Instrument Sans\", sans-serif"
+          },
+          "--text-xs": {
+            "declared": ".75rem",
+            "computed": ".75rem"
+          },
+          "--text-sm": {
+            "declared": ".875rem",
+            "computed": ".875rem"
+          },
+          "--text-base": {
+            "declared": "1rem",
+            "computed": "1rem"
+          },
+          "--text-lg": {
+            "declared": "1.125rem",
+            "computed": "1.125rem"
+          },
+          "--text-xl": {
+            "declared": "1.25rem",
+            "computed": "1.25rem"
+          },
+          "--text-2xl": {
+            "declared": "1.5rem",
+            "computed": "1.5rem"
+          },
+          "--text-3xl": {
+            "declared": "1.375rem",
+            "computed": "2rem"
+          },
+          "--text-4xl": {
+            "declared": "1.5rem",
+            "computed": "2.5rem"
+          },
+          "--text-5xl": {
+            "declared": "1.75rem",
+            "computed": "3.5rem"
+          },
+          "--leading-tight": {
+            "declared": "1.1",
+            "computed": "1.1"
+          },
+          "--leading-snug": {
+            "declared": "1.3",
+            "computed": "1.3"
+          },
+          "--leading-normal": {
+            "declared": "1.6",
+            "computed": "1.6"
+          },
+          "--space-xxs": {
+            "declared": ".25rem",
+            "computed": ".25rem"
+          },
+          "--space-xs": {
+            "declared": ".5rem",
+            "computed": ".5rem"
+          },
+          "--space-sm": {
+            "declared": ".75rem",
+            "computed": ".75rem"
+          },
+          "--space-md": {
+            "declared": "1rem",
+            "computed": "1rem"
+          },
+          "--space-lg": {
+            "declared": "1.5rem",
+            "computed": "1.5rem"
+          },
+          "--space-xl": {
+            "declared": "2rem",
+            "computed": "2rem"
+          },
+          "--space-2xl": {
+            "declared": "3rem",
+            "computed": "3rem"
+          },
+          "--space-3xl": {
+            "declared": "4rem",
+            "computed": "4rem"
+          },
+          "--space-4xl": {
+            "declared": "5rem",
+            "computed": "5rem"
+          },
+          "--space-5xl": {
+            "declared": "8rem",
+            "computed": "8rem"
+          },
+          "--container-max": {
+            "declared": "1200px",
+            "computed": "1200px"
+          },
+          "--container-padding": {
+            "declared": "1rem",
+            "computed": "1.5rem"
+          },
+          "--radius-sm": {
+            "declared": ".375rem",
+            "computed": ".375rem"
+          },
+          "--radius-md": {
+            "declared": ".5rem",
+            "computed": ".5rem"
+          },
+          "--radius-lg": {
+            "declared": "1rem",
+            "computed": "1rem"
+          },
+          "--radius-card": {
+            "declared": "1.25rem",
+            "computed": "1.25rem"
+          },
+          "--radius-full": {
+            "declared": "9999px",
+            "computed": "9999px"
+          },
+          "--shadow-button": {
+            "declared": "4px 4px 0 0 var(--color-black)",
+            "computed": "4px 4px 0 0 #000000"
+          },
+          "--shadow-card": {
+            "declared": "0 2px 8px rgba(0, 0, 0, .08)",
+            "computed": "0 2px 8px rgba(0, 0, 0, .08)"
+          },
+          "--transition-fast": {
+            "declared": ".15s ease",
+            "computed": ".15s ease"
+          },
+          "--transition-normal": {
+            "declared": ".3s ease",
+            "computed": ".3s ease"
+          },
+          "--focus-ring-color": {
+            "declared": "var(--color-black)",
+            "computed": "#000000"
+          },
+          "--focus-ring-width": {
+            "declared": "2px",
+            "computed": "2px"
+          },
+          "--focus-ring-offset": {
+            "declared": "2px",
+            "computed": "2px"
+          },
+          "--icon-xs": {
+            "declared": ".75rem",
+            "computed": ".75rem"
+          },
+          "--icon-sm": {
+            "declared": "1rem",
+            "computed": "1rem"
+          },
+          "--icon-md": {
+            "declared": "1.5rem",
+            "computed": "1.5rem"
+          },
+          "--icon-lg": {
+            "declared": "2rem",
+            "computed": "2rem"
+          },
+          "--icon-xl": {
+            "declared": "3rem",
+            "computed": "3rem"
+          }
+        },
+        "fonts": [
+          {
+            "family": "Instrument Sans",
+            "weight": "400 700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Syncopate",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Syncopate",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "logoCandidates": [
+          {
+            "tag": "img",
+            "selector": "header > div > div > div:nth-of-type(2) > img:nth-of-type(1)",
+            "src": "https://www.wknd-trendsetters.site/images/hero-hiphop-dance.avif",
+            "inlineSvg": false,
+            "alt": "Hip-hop dance style",
+            "ariaLabel": null,
+            "class": "cover-image",
+            "id": null,
+            "href": null,
+            "inHomeLink": false,
+            "rect": {
+              "x": 752,
+              "y": 234,
+              "w": 268,
+              "h": 179
+            }
+          },
+          {
+            "tag": "img",
+            "selector": "header > div > div > div:nth-of-type(2) > img:nth-of-type(2)",
+            "src": "https://www.wknd-trendsetters.site/images/hero-family-vacation.avif",
+            "inlineSvg": false,
+            "alt": "Family on vacation",
+            "ariaLabel": null,
+            "class": "cover-image",
+            "id": null,
+            "href": null,
+            "inHomeLink": false,
+            "rect": {
+              "x": 1028,
+              "y": 234,
+              "w": 268,
+              "h": 179
+            }
+          },
+          {
+            "tag": "img",
+            "selector": "header > div > div > div:nth-of-type(2) > img:nth-of-type(3)",
+            "src": "https://www.wknd-trendsetters.site/images/hero-music-concert.avif",
+            "inlineSvg": false,
+            "alt": "Music fans at concert",
+            "ariaLabel": null,
+            "class": "cover-image",
+            "id": null,
+            "href": null,
+            "inHomeLink": false,
+            "rect": {
+              "x": 752,
+              "y": 421,
+              "w": 268,
+              "h": 179
+            }
+          }
+        ],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://www.wknd-trendsetters.site/"
+      }
+    }
+  },
+  "aggregate": {
+    "counts": {
+      "pages": 1,
+      "widths": [
+        360,
+        1440
+      ],
+      "measurements": 2
+    },
+    "colors": [
+      {
+        "hex": "#000000",
+        "values": [
+          "rgb(0, 0, 0)"
+        ],
+        "weight": 150,
+        "bgArea": 2389345,
+        "by": {
+          "text": 78,
+          "background": 10,
+          "border": 8,
+          "link": 10,
+          "button-text": 12,
+          "button-background": 6,
+          "button-border": 8,
+          "heading": 18
+        },
+        "roles": [
+          "surface",
+          "text",
+          "primary",
+          "heading"
+        ],
+        "sources": [
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "body > div > div > div > a > div:nth-of-type(2)",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "body > a",
+            "prop": "background"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "body > div > div > div > div > div > a",
+            "prop": "border"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+            "prop": "link"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "#tab-1",
+            "prop": "button-text"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "values": [
+          "rgb(255, 255, 255)",
+          "rgb(245, 245, 245)"
+        ],
+        "weight": 46,
+        "bgArea": 17596290,
+        "by": {
+          "text": 12,
+          "background": 16,
+          "button-text": 6,
+          "button-background": 6,
+          "border": 2,
+          "button-border": 2,
+          "heading": 2
+        },
+        "roles": [
+          "background"
+        ],
+        "sources": [
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "body > a",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "body",
+            "prop": "background"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "header",
+            "prop": "background"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "body > div > div > div > div > div > a",
+            "prop": "button-text"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "#tab-0",
+            "prop": "button-background"
+          }
+        ]
+      },
+      {
+        "hex": "#e8e8e8",
+        "values": [
+          "rgb(232, 232, 232)",
+          "rgb(239, 239, 239)"
+        ],
+        "weight": 42,
+        "bgArea": 148584,
+        "by": {
+          "border": 24,
+          "background": 6,
+          "button-border": 6,
+          "button-background": 6
+        },
+        "roles": [
+          "secondary",
+          "border"
+        ],
+        "sources": [
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "body > div",
+            "prop": "border"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "#tab-1",
+            "prop": "background"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "#tab-1",
+            "prop": "button-border"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "#tab-1",
+            "prop": "button-background"
+          }
+        ]
+      },
+      {
+        "hex": "#666666",
+        "values": [
+          "rgb(102, 102, 102)"
+        ],
+        "weight": 20,
+        "by": {
+          "text": 18,
+          "link": 2
+        },
+        "roles": [
+          "accent"
+        ],
+        "sources": [
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(2)",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "#main-content > section:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(2)",
+            "prop": "link"
+          }
+        ]
+      },
+      {
+        "hex": "#999999",
+        "values": [
+          "rgb(153, 153, 153)"
+        ],
+        "weight": 42,
+        "by": {
+          "text": 36,
+          "heading": 6
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "nav > ul > li:nth-of-type(1) > h2",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "nav > ul > li:nth-of-type(1) > h2",
+            "prop": "heading"
+          }
+        ]
+      },
+      {
+        "hex": "#404040",
+        "values": [
+          "rgb(64, 64, 64)"
+        ],
+        "weight": 18,
+        "bgArea": 12960,
+        "by": {
+          "background": 10,
+          "text": 8
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "footer > div > div > div > ul > li:nth-of-type(1) > a",
+            "prop": "background"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "#main-content > section:nth-of-type(5) > div > div > div:nth-of-type(2) > details:nth-of-type(1) > div > p",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#f4fe8b",
+        "values": [
+          "rgb(244, 254, 139)"
+        ],
+        "weight": 8,
+        "bgArea": 23378,
+        "by": {
+          "background": 8
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "#main-content > section:nth-of-type(4) > div > div:nth-of-type(2) > a:nth-of-type(1) > div:nth-of-type(2) > div > span:nth-of-type(1)",
+            "prop": "background"
+          }
+        ]
+      }
+    ],
+    "type": {
+      "families": [
+        {
+          "family": "Syncopate",
+          "count": 26,
+          "headings": 26,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "family": "Instrument Sans",
+          "count": 22,
+          "headings": 0,
+          "text": 12,
+          "buttons": 10
+        },
+        {
+          "family": "Arial",
+          "count": 8,
+          "headings": 0,
+          "text": 0,
+          "buttons": 8
+        }
+      ],
+      "headingFamily": "Syncopate",
+      "bodyFamily": "Instrument Sans",
+      "sizes": [
+        {
+          "px": 56,
+          "count": 2,
+          "headings": 2,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 40,
+          "count": 4,
+          "headings": 4,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 28,
+          "count": 2,
+          "headings": 2,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 24,
+          "count": 4,
+          "headings": 4,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 20,
+          "count": 2,
+          "headings": 0,
+          "text": 2,
+          "buttons": 0
+        },
+        {
+          "px": 18,
+          "count": 18,
+          "headings": 8,
+          "text": 10,
+          "buttons": 0
+        },
+        {
+          "px": 14,
+          "count": 16,
+          "headings": 6,
+          "text": 0,
+          "buttons": 10
+        },
+        {
+          "px": 13.33,
+          "count": 8,
+          "headings": 0,
+          "text": 0,
+          "buttons": 8
+        }
+      ],
+      "weights": [
+        {
+          "weight": "700",
+          "count": 26,
+          "headings": 26,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "weight": "400",
+          "count": 20,
+          "headings": 0,
+          "text": 12,
+          "buttons": 8
+        },
+        {
+          "weight": "600",
+          "count": 10,
+          "headings": 0,
+          "text": 0,
+          "buttons": 10
+        }
+      ],
+      "levels": {
+        "h1": {
+          "fontSize": 56,
+          "fontWeight": "700",
+          "count": 1,
+          "score": 98
+        },
+        "h2": {
+          "fontSize": 40,
+          "fontWeight": "700",
+          "count": 4,
+          "score": 140
+        },
+        "h3": {
+          "fontSize": 18,
+          "fontWeight": "700",
+          "count": 8,
+          "score": 89.1
+        }
+      }
+    },
+    "motifs": {
+      "radius": {
+        "mode": "20px",
+        "areaMode": "20px",
+        "pill": "9999px",
+        "values": [
+          {
+            "value": "20px",
+            "count": 36,
+            "area": 4047640,
+            "sources": [
+              {
+                "url": "https://www.wknd-trendsetters.site/",
+                "selector": "header > div > div > div:nth-of-type(2) > img:nth-of-type(1)"
+              },
+              {
+                "url": "https://www.wknd-trendsetters.site/",
+                "selector": "header > div > div > div:nth-of-type(2) > img:nth-of-type(2)"
+              },
+              {
+                "url": "https://www.wknd-trendsetters.site/",
+                "selector": "header > div > div > div:nth-of-type(2) > img:nth-of-type(3)"
+              }
+            ]
+          },
+          {
+            "value": "9999px",
+            "count": 34,
+            "area": 127080,
+            "sources": [
+              {
+                "url": "https://www.wknd-trendsetters.site/",
+                "selector": "body > div > div > div > div > div > a"
+              },
+              {
+                "url": "https://www.wknd-trendsetters.site/",
+                "selector": "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(1)"
+              },
+              {
+                "url": "https://www.wknd-trendsetters.site/",
+                "selector": "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)"
+              }
+            ]
+          },
+          {
+            "value": "16px",
+            "count": 16,
+            "area": 510740,
+            "sources": [
+              {
+                "url": "https://www.wknd-trendsetters.site/",
+                "selector": "#tab-0"
+              },
+              {
+                "url": "https://www.wknd-trendsetters.site/",
+                "selector": "#tab-1"
+              },
+              {
+                "url": "https://www.wknd-trendsetters.site/",
+                "selector": "#tab-2"
+              }
+            ]
+          },
+          {
+            "value": "8px",
+            "count": 4,
+            "area": 11376,
+            "sources": [
+              {
+                "url": "https://www.wknd-trendsetters.site/",
+                "selector": "#nav-menu > ul > li:nth-of-type(1) > a"
+              },
+              {
+                "url": "https://www.wknd-trendsetters.site/",
+                "selector": "#nav-menu > ul > li:nth-of-type(2) > a"
+              },
+              {
+                "url": "https://www.wknd-trendsetters.site/",
+                "selector": "#nav-menu > ul > li:nth-of-type(3) > a"
+              }
+            ]
+          },
+          {
+            "value": "0px 0px 8px 8px",
+            "count": 2,
+            "area": 12860,
+            "sources": [
+              {
+                "url": "https://www.wknd-trendsetters.site/",
+                "selector": "body > a"
+              }
+            ]
+          }
+        ]
+      },
+      "shadows": [
+        {
+          "value": "rgb(0, 0, 0) 4px 4px 0px 0px",
+          "count": 6,
+          "sources": [
+            {
+              "url": "https://www.wknd-trendsetters.site/",
+              "selector": "body > div > div > div > div > div > a"
+            },
+            {
+              "url": "https://www.wknd-trendsetters.site/",
+              "selector": "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.wknd-trendsetters.site/",
+              "selector": "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.3) 4px 4px 0px 0px",
+          "count": 2,
+          "sources": [
+            {
+              "url": "https://www.wknd-trendsetters.site/",
+              "selector": "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(2) > div > a"
+            }
+          ]
+        }
+      ],
+      "gradients": [
+        {
+          "value": "linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 60%)",
+          "count": 2,
+          "area": 844474,
+          "sources": [
+            {
+              "url": "https://www.wknd-trendsetters.site/",
+              "selector": "#main-content > section:nth-of-type(6) > div > div > div > div:nth-of-type(1)"
+            }
+          ]
+        }
+      ]
+    },
+    "hover": [
+      {
+        "kind": "button",
+        "from": {
+          "boxShadow": "rgb(0, 0, 0) 4px 4px 0px 0px"
+        },
+        "to": {
+          "boxShadow": "rgb(0, 0, 0) 6px 6px 0px 0px"
+        },
+        "count": 4,
+        "sources": [
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "body > div > div > div > div > div > a"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "body > div > div > div > div > div > a"
+          },
+          {
+            "url": "https://www.wknd-trendsetters.site/",
+            "selector": "header > div > div > div:nth-of-type(1) > div > a:nth-of-type(2)"
+          }
+        ]
+      }
+    ],
+    "logo": {
+      "source": "none",
+      "url": null,
+      "selector": null
+    },
+    "iconFont": null
+  }
+}

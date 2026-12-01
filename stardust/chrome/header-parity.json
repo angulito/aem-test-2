@@ -1,0 +1,24 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-11-24T15:54:44.170Z",
+ "source": "https://www.wknd-trendsetters.site/",
+ "build": "https://main--5daa99d3--aemcoder.aem.live/",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  360,
+  1440
+ ],
+ "stage": "published",
+ "round": {
+  "label": "compare-1",
+  "kind": "first"
+ },
+ "counts": {
+  "error": 0,
+  "warn": 0,
+  "decided": 0,
+  "classed": 0
+ },
+ "findings": []
+}

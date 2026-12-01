@@ -1,0 +1,46 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-11-24T14:50:21.766Z",
+  "input": "stardust/current/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "www.wknd-trendsetters.site"
+ ],
+ "consent": {
+  "cmp": null,
+  "model": "owner-decision",
+  "categories": [],
+  "ruleSets": 0,
+  "consentMode": null
+ },
+ "routes": [
+  {
+   "id": "cloudflare-web-analytics",
+   "vendor": "Cloudflare Web Analytics",
+   "src": "https://static.cloudflareinsights.com/beacon.min.js",
+   "boot": null,
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false,
+   "attributes": {
+    "data-cf-beacon": "{\"token\":\"aff84d1a39a542689046b2ad946e5d2a\",\"spa\":2}"
+   },
+   "from": "stardust/current/pages/index.html (rendered DOM; injected at the Cloudflare edge, absent from the origin HTML)"
+  }
+ ],
+ "otherTags": [],
+ "tagManagers": [],
+ "dataLayers": [],
+ "tagNotes": {},
+ "rewrite": {
+  "library": null,
+  "rules": [],
+  "dataElements": [],
+  "dataLayer": [],
+  "dataLayerPaths": []
+ },
+ "aemMartech": null,
+ "target": null
+}

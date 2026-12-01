@@ -1,0 +1,21 @@
+[live-session] waiting to pace live navigations to main--5daa99d3--aemcoder.aem.live (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 904 ms
+content-presence @ 360px (chrome) — origin https://www.wknd-trendsetters.site/ (docH 10074, 87 items, HTTP 200) vs served https://main--5daa99d3--aemcoder.aem.live/ (docH 10074, 103 items, HTTP 200)
+scope: main#main-content vs main#main-content (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 1 | fresh looks, bold stories, real life | 4/4 | 0/0 | 1/1 | 4/4 | - |
+| 2 | fresh looks, bold moves, real stories | 0/0 | 0/0 | 3/2 | 0/0 | - |
+| 3 | style in every snapshot | 0/0 | 4/4 | 4/4 | 13/13 | - |
+| 4 | latest articles | 1/1 | 0/0 | 1/1 | 1/1 | - |
+| 5 | tennis style, redefined | 1/1 | 0/0 | 0/0 | 1/1 | - |
+| 6 | sunkissed and effortless | 1/1 | 0/0 | 0/0 | 1/1 | - |
+| 7 | party fits that pop | 1/1 | 0/0 | 0/0 | 1/1 | - |
+| 8 | game on, style up | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 9 | got questions? we've got answers. | 0/0 | 0/4 | 1/5 | 1/1 | COUNT TEXT |
+| 10 | fresh looks, bold stories, real life | 1/1 | 0/0 | 1/1 | 0/0 | - |
+  🟡 COUNT TEXT: band "got questions? we've got answers.": 1 origin → 5 served visible
+Content: MISSING 0 (headings 0, links 0) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 0 hidden 0 / moved 0 extra 0 / count deltas 1
+Findings: 1 (0 structural 🔴)
+Clipped (served side): 0 — origin side 4
+json → stardust/replica/gates/index-360/content-presence-pub1.json

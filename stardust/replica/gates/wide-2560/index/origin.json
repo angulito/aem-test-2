@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.wknd-trendsetters.site/",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/index",
+    "capturedAt": "2026-11-24T15:51:58.677Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/index/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-11-24T15:52:51.202Z"
+}

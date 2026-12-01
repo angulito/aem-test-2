@@ -1,0 +1,62 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-24T15:12:06.521Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-24T15:57:02.044Z",
+  "pages": [
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "WKND Trendsetters - Fresh Looks, Bold Stories, Real Life",
+      "templateId": "index",
+      "source": {
+        "migratedHtml": "stardust/migrated/index.html",
+        "metaJson": "stardust/migrated/_meta.json",
+        "sourceHash": "sha256:35674cea434f76f617356474ae7d531bdeb6539eed52e6d1744ad46c6d61470d",
+        "sourceUrl": "https://www.wknd-trendsetters.site/"
+      },
+      "blocks": [
+        "hero",
+        "feature",
+        "gallery",
+        "testimonials",
+        "articles",
+        "faq",
+        "cta"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--5daa99d3--aemcoder.aem.live/",
+        "deployedAt": "2026-11-24T15:40:50.230Z",
+        "verifiedAt": "2026-11-24T15:56:54.774Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.19,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T15:57:02.044Z"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "total": 7,
+  "limit": 7,
+  "offset": 0,
+  "data": [
+    {
+      "name": "articles",
+      "path": "https://content.da.live/aemcoder/5daa99d3/library/blocks/articles"
+    },
+    {
+      "name": "cta",
+      "path": "https://content.da.live/aemcoder/5daa99d3/library/blocks/cta"
+    },
+    {
+      "name": "faq",
+      "path": "https://content.da.live/aemcoder/5daa99d3/library/blocks/faq"
+    },
+    {
+      "name": "feature",
+      "path": "https://content.da.live/aemcoder/5daa99d3/library/blocks/feature"
+    },
+    {
+      "name": "gallery",
+      "path": "https://content.da.live/aemcoder/5daa99d3/library/blocks/gallery"
+    },
+    {
+      "name": "hero",
+      "path": "https://content.da.live/aemcoder/5daa99d3/library/blocks/hero"
+    },
+    {
+      "name": "testimonials",
+      "path": "https://content.da.live/aemcoder/5daa99d3/library/blocks/testimonials"
+    }
+  ],
+  ":type": "sheet"
+}

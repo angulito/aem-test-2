@@ -1,0 +1,31 @@
+{
+  "runtime": "vanilla-eds",
+  "probedFrom": ["scripts/scripts.js", "scripts/aem.js", "blocks/fragment/fragment.js"],
+  "blockWrapperClass": "block",
+  "blockWrapper": "div.<name>-wrapper > div.<name>.block[data-block-name]; section gains .<name>-container",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "buttonRule": "decorateButtons(): p a[href] alone in its <p>, wrapped in <strong> (primary), <em> (secondary) or both (accent); also sets a.title",
+  "wrapTextNodes": true,
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "fragmentDecoration": "loadFragment() runs decorateMain() (icons, sections, blocks, buttons) + loadSections() on the fragment",
+  "emptySectionCollapse": true,
+  "iconDecoration": "span.icon.icon-<name> gets <img src=/icons/<name>.svg loading=lazy width=16 height=16 alt=''>",
+  "chrome": {
+    "header": "loadLazy → loadHeader(body > header) → blocks/header fetches /nav (nav metadata overrides)",
+    "footer": "loadLazy → loadFooter(body > footer) → blocks/footer fetches /footer (footer metadata overrides)",
+    "decodeTier": "template-slotted"
+  },
+  "fonts": "styles/fonts.css via loadFonts() (eager on >=900px or fonts-loaded flag, always in loadLazy); -fallback faces in styles/styles.css",
+  "breakpoints": {
+    "direction": "mobile-first",
+    "switchPoints": [480, 768, 992],
+    "jsDesktopQuery": "(width >= 992px)",
+    "source": "prototype max-width 479/767/991 converted"
+  },
+  "sectionStyles": {
+    "tint": "prototype .band--tint (gray-100 ground)",
+    "inverse": "prototype .band--inverse (black ground, white text)"
+  },
+  "navHeight": "83.4px at all widths (16px + 50.4px button + 16px + 1px border)"
+}

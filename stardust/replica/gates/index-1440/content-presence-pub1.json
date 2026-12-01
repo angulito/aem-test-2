@@ -1,0 +1,4162 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-24T15:46:10.221Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.wknd-trendsetters.site/",
+  "at": "2026-11-24T15:46:08.293Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5667,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 24,
+    "y": -900,
+    "w": 168,
+    "h": 38,
+    "text": "skip to main content",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.container > div.nav-inner > a.logo",
+    "x": 144,
+    "y": 25,
+    "w": 182,
+    "h": 32,
+    "text": "fashion blog",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li.nav-menu-list-item > a.nav-link > div",
+    "x": 604,
+    "y": 30,
+    "w": 45,
+    "h": 22,
+    "text": "Trends"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item > a.nav-link",
+    "x": 684,
+    "y": 22,
+    "w": 65,
+    "h": 38,
+    "text": "about",
+    "href": "/fashion-trends-of-the-season"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item > a.nav-link",
+    "x": 757,
+    "y": 22,
+    "w": 53,
+    "h": 38,
+    "text": "blog",
+    "href": "/blog"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.nav-menu-dropdown > div.nav-link > div",
+    "x": 830,
+    "y": 30,
+    "w": 54,
+    "h": 22,
+    "text": "Support"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.nav-right > div.button-group > a.button",
+    "x": 1177,
+    "y": 16,
+    "w": 119,
+    "h": 50,
+    "text": "subscribe",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.tablet-1-column > div > h1.h1-heading",
+    "x": 144,
+    "y": 211,
+    "w": 544,
+    "h": 246,
+    "level": 1,
+    "text": "fresh looks, bold stories, real life"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.tablet-1-column > div > p.subheading",
+    "x": 144,
+    "y": 482,
+    "w": 544,
+    "h": 58,
+    "text": "Dive into our latest style adventures—see how young trendsetters own every momen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.button-group > a.button",
+    "x": 144,
+    "y": 571,
+    "w": 110,
+    "h": 50,
+    "text": "see case",
+    "href": "/case-studies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.button-group > a.button.secondary-button",
+    "x": 270,
+    "y": 571,
+    "w": 117,
+    "h": 50,
+    "text": "all stories",
+    "href": "/fashion-insights"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.tablet-1-column > div.grid-layout.tablet-1-column > img.cover-image",
+    "x": 752,
+    "y": 234,
+    "w": 268,
+    "h": 179,
+    "text": "hip-hop dance style",
+    "file": "hero-hiphop-dance"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.tablet-1-column > div.grid-layout.tablet-1-column > img.cover-image",
+    "x": 1028,
+    "y": 234,
+    "w": 268,
+    "h": 179,
+    "text": "family on vacation",
+    "file": "hero-family-vacation"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.tablet-1-column > div.grid-layout.tablet-1-column > img.cover-image",
+    "x": 752,
+    "y": 421,
+    "w": 268,
+    "h": 179,
+    "text": "music fans at concert",
+    "file": "hero-music-concert"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.tablet-1-column > div > img.cover-image.utility-aspect-3x2",
+    "x": 144,
+    "y": 878,
+    "w": 564,
+    "h": 376,
+    "text": "thrilling adventure spots",
+    "file": "adventure-spots"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.breadcrumbs > a.text-link",
+    "x": 732,
+    "y": 937,
+    "w": 45,
+    "h": 26,
+    "text": "home",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.breadcrumbs > a.text-link.secondary-text-link",
+    "x": 805,
+    "y": 937,
+    "w": 94,
+    "h": 26,
+    "text": "case studies",
+    "href": "/case-studies"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.tablet-1-column > div > h2.h2-heading",
+    "x": 732,
+    "y": 994,
+    "w": 564,
+    "h": 132,
+    "level": 2,
+    "text": "fresh looks, bold moves, real stories"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.flex-horizontal.flex-gap-xxs > span.paragraph-sm.utility-text-black",
+    "x": 752,
+    "y": 1142,
+    "w": 86,
+    "h": 22,
+    "text": "Taylor Brooks"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.flex-horizontal.flex-gap-xxs > span.paragraph-sm.utility-text-secondary",
+    "x": 732,
+    "y": 1173,
+    "w": 86,
+    "h": 22,
+    "text": "June 12, 2024"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.flex-horizontal.flex-gap-xxs > span.paragraph-sm.utility-text-secondary",
+    "x": 830,
+    "y": 1173,
+    "w": 67,
+    "h": 22,
+    "text": "4 min read"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.utility-text-align-center.utility-margin-bottom-8rem > h2.h2-heading",
+    "x": 144,
+    "y": 1510,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "style in every snapshot"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.utility-text-align-center.utility-margin-bottom-8rem > p.paragraph-lg",
+    "x": 144,
+    "y": 1566,
+    "w": 1152,
+    "h": 29,
+    "text": "Peek the latest looks in action"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-4-column > div.utility-aspect-1x1 > img.cover-image",
+    "x": 144,
+    "y": 1723,
+    "w": 279,
+    "h": 279,
+    "text": "hip-hop dance",
+    "file": "hero-hiphop-dance"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-4-column > div.utility-aspect-1x1 > img.cover-image",
+    "x": 435,
+    "y": 1723,
+    "w": 279,
+    "h": 279,
+    "text": "beach destination",
+    "file": "beach-destination"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-4-column > div.utility-aspect-1x1 > img.cover-image",
+    "x": 726,
+    "y": 1723,
+    "w": 279,
+    "h": 279,
+    "text": "concert crowd",
+    "file": "concert-crowd"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-4-column > div.utility-aspect-1x1 > img.cover-image",
+    "x": 1017,
+    "y": 1723,
+    "w": 279,
+    "h": 279,
+    "text": "campus life",
+    "file": "campus-life"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-4-column > div.utility-aspect-1x1 > img.cover-image",
+    "x": 144,
+    "y": 2014,
+    "w": 279,
+    "h": 279,
+    "text": "gaming tournaments",
+    "file": "gaming-tournaments"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-4-column > div.utility-aspect-1x1 > img.cover-image",
+    "x": 435,
+    "y": 2014,
+    "w": 279,
+    "h": 279,
+    "text": "mobile game character",
+    "file": "mobile-game-character"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-4-column > div.utility-aspect-1x1 > img.cover-image",
+    "x": 726,
+    "y": 2014,
+    "w": 279,
+    "h": 279,
+    "text": "fashion inspiration",
+    "file": "fashion-inspiration"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-4-column > div.utility-aspect-1x1 > img.cover-image",
+    "x": 1017,
+    "y": 2014,
+    "w": 279,
+    "h": 279,
+    "text": "campus tour",
+    "file": "campus-tour"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.tablet-1-column > div > img.cover-image",
+    "x": 144,
+    "y": 2549,
+    "w": 568,
+    "h": 426,
+    "text": "alex rivera",
+    "file": "hero-hiphop-dance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.paragraph-xl.utility-margin-bottom-0 > strong",
+    "x": 728,
+    "y": 2649,
+    "w": 106,
+    "h": 24,
+    "text": "Alex Rivera"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > div",
+    "x": 728,
+    "y": 2677,
+    "w": 568,
+    "h": 26,
+    "text": "Streetwear Enthusiast"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.tablet-1-column > div > p.paragraph-xl",
+    "x": 728,
+    "y": 2734,
+    "w": 568,
+    "h": 96,
+    "text": "“Wearing new brands makes every day feel like a runway. I love mixing sporty vib"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-wrapper > div.grid-layout.desktop-4-column > button#tab-0",
+    "x": 144,
+    "y": 2975,
+    "w": 276,
+    "h": 82,
+    "text": "alex rivera streetwear enthusiast"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex-horizontal.y-center > div.avatar > img.cover-image",
+    "x": 161,
+    "y": 2992,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "avatar-alex"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-wrapper > div.grid-layout.desktop-4-column > button#tab-1",
+    "x": 436,
+    "y": 2975,
+    "w": 276,
+    "h": 82,
+    "text": "taylor kim casual style blogger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex-horizontal.y-center > div.avatar > img.cover-image",
+    "x": 453,
+    "y": 2992,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "avatar-taylor"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-wrapper > div.grid-layout.desktop-4-column > button#tab-2",
+    "x": 728,
+    "y": 2975,
+    "w": 276,
+    "h": 82,
+    "text": "jordan ellis trend spotter"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex-horizontal.y-center > div.avatar > img.cover-image",
+    "x": 745,
+    "y": 2992,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "avatar-jordan"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-wrapper > div.grid-layout.desktop-4-column > button#tab-3",
+    "x": 1020,
+    "y": 2975,
+    "w": 276,
+    "h": 82,
+    "text": "morgan blake party scene curator"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex-horizontal.y-center > div.avatar > img.cover-image",
+    "x": 1037,
+    "y": 2992,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "avatar-morgan"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.utility-text-align-center > h2.h2-heading",
+    "x": 144,
+    "y": 3313,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "latest articles"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.utility-text-align-center > p.paragraph-lg",
+    "x": 144,
+    "y": 3369,
+    "w": 1152,
+    "h": 29,
+    "text": "Fresh looks, bold moves"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-4-column > a.article-card.card-link",
+    "x": 144,
+    "y": 3461,
+    "w": 276,
+    "h": 300,
+    "text": "casual cool may 12 tennis style, redefined",
+    "href": "/blog/latest-trends-young-casual-fashion"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card.card-link > div.article-card-image > img.cover-image",
+    "x": 145,
+    "y": 3462,
+    "w": 274,
+    "h": 171,
+    "text": "tennis style, redefined",
+    "file": "hero-hiphop-dance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card.card-link > div.article-card-body > h3.h4-heading",
+    "x": 169,
+    "y": 3697,
+    "w": 226,
+    "h": 40,
+    "level": 3,
+    "text": "tennis style, redefined"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-4-column > a.article-card.card-link",
+    "x": 436,
+    "y": 3461,
+    "w": 276,
+    "h": 300,
+    "text": "beach vibes may 10 sunkissed and effortless",
+    "href": "/blog/fashion-trends-young-culture"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card.card-link > div.article-card-image > img.cover-image",
+    "x": 437,
+    "y": 3462,
+    "w": 274,
+    "h": 171,
+    "text": "sunkissed and effortless",
+    "file": "fundraising-event"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card.card-link > div.article-card-body > h3.h4-heading",
+    "x": 461,
+    "y": 3697,
+    "w": 226,
+    "h": 40,
+    "level": 3,
+    "text": "sunkissed and effortless"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-4-column > a.article-card.card-link",
+    "x": 728,
+    "y": 3461,
+    "w": 276,
+    "h": 300,
+    "text": "night out may 8 party fits that pop",
+    "href": "/blog/fashion-trends-young-style"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card.card-link > div.article-card-image > img.cover-image",
+    "x": 729,
+    "y": 3462,
+    "w": 274,
+    "h": 171,
+    "text": "party fits that pop",
+    "file": "hero-family-vacation"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card.card-link > div.article-card-body > h3.h4-heading",
+    "x": 753,
+    "y": 3697,
+    "w": 226,
+    "h": 40,
+    "level": 3,
+    "text": "party fits that pop"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-4-column > a.article-card.card-link",
+    "x": 1020,
+    "y": 3461,
+    "w": 276,
+    "h": 300,
+    "text": "sport mode may 5 game on, style up",
+    "href": "/blog/fashion-blog-post"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card.card-link > div.article-card-image > img.cover-image",
+    "x": 1021,
+    "y": 3462,
+    "w": 274,
+    "h": 171,
+    "text": "game on, style up",
+    "file": "mobile-game-character"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card.card-link > div.article-card-body > h3.h4-heading",
+    "x": 1045,
+    "y": 3697,
+    "w": 226,
+    "h": 40,
+    "level": 3,
+    "text": "game on, style up"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.tablet-1-column > div > h2.h2-heading",
+    "x": 144,
+    "y": 4017,
+    "w": 544,
+    "h": 132,
+    "level": 2,
+    "text": "got questions? we've got answers."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.tablet-1-column > div > p.subheading",
+    "x": 144,
+    "y": 4165,
+    "w": 544,
+    "h": 29,
+    "text": "Fashion FAQs, answered fast"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "details.faq-item > div.faq-answer > p",
+    "x": 785,
+    "y": 4095,
+    "w": 478,
+    "h": 54,
+    "text": "We keep it fresh! Check our weekly trend roundups and street style snaps for wha"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "details.faq-item > div.faq-answer > p",
+    "x": 785,
+    "y": 4182,
+    "w": 478,
+    "h": 54,
+    "text": "Absolutely! Tag us on socials or use our upload form to get featured in our next"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "details.faq-item > div.faq-answer > p",
+    "x": 785,
+    "y": 4269,
+    "w": 478,
+    "h": 54,
+    "text": "From city streets to beach parties, we're always on the lookout for bold looks a"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "details.faq-item > div.faq-answer > p",
+    "x": 785,
+    "y": 4356,
+    "w": 478,
+    "h": 54,
+    "text": "Sign up for our newsletter or jump into the comments—everyone's welcome to join "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-1-column > div.utility-position-relative.utility-radius-card > img.cover-image.utility-overlay",
+    "x": 144,
+    "y": 4613,
+    "w": 1152,
+    "h": 559,
+    "text": "",
+    "file": "networking-event"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.utility-position-relative.utility-radius-card > div.card-body.utility-max-width-lg > h2.h1-heading",
+    "x": 208,
+    "y": 4677,
+    "w": 544,
+    "h": 246,
+    "level": 2,
+    "text": "fresh looks, bold stories, real life"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.utility-position-relative.utility-radius-card > div.card-body.utility-max-width-lg > p.subheading",
+    "x": 208,
+    "y": 4939,
+    "w": 544,
+    "h": 86,
+    "text": "Dive into our latest case study: see how young trendsetters rock new brands from"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-body.utility-max-width-lg > div.button-group > a.button.inverse-button",
+    "x": 208,
+    "y": 5057,
+    "w": 115,
+    "h": 50,
+    "text": "see more",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.flex-vertical.flex-gap-sm > a.logo",
+    "x": 144,
+    "y": 5380,
+    "w": 182,
+    "h": 32,
+    "text": "fashion blog",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-icons-group > li > a.footer-icon-link",
+    "x": 144,
+    "y": 5551,
+    "w": 36,
+    "h": 36,
+    "text": "facebook",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-icons-group > li > a.footer-icon-link",
+    "x": 192,
+    "y": 5551,
+    "w": 36,
+    "h": 36,
+    "text": "instagram",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-icons-group > li > a.footer-icon-link",
+    "x": 240,
+    "y": 5551,
+    "w": 36,
+    "h": 36,
+    "text": "x",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-icons-group > li > a.footer-icon-link",
+    "x": 288,
+    "y": 5551,
+    "w": 36,
+    "h": 36,
+    "text": "linkedin",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-icons-group > li > a.footer-icon-link",
+    "x": 336,
+    "y": 5551,
+    "w": 36,
+    "h": 36,
+    "text": "youtube",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > h2.h6-heading.utility-text-secondary",
+    "x": 444,
+    "y": 5380,
+    "w": 252,
+    "h": 15,
+    "level": 2,
+    "text": "trends"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 444,
+    "y": 5395,
+    "w": 252,
+    "h": 38,
+    "text": "style",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 444,
+    "y": 5434,
+    "w": 252,
+    "h": 38,
+    "text": "looks",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 444,
+    "y": 5472,
+    "w": 252,
+    "h": 38,
+    "text": "events",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 444,
+    "y": 5510,
+    "w": 252,
+    "h": 38,
+    "text": "brands",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 444,
+    "y": 5549,
+    "w": 252,
+    "h": 38,
+    "text": "tips",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > h2.h6-heading.utility-text-secondary",
+    "x": 744,
+    "y": 5380,
+    "w": 252,
+    "h": 15,
+    "level": 2,
+    "text": "inspire"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 744,
+    "y": 5395,
+    "w": 252,
+    "h": 38,
+    "text": "stories",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 744,
+    "y": 5434,
+    "w": 252,
+    "h": 38,
+    "text": "people",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 744,
+    "y": 5472,
+    "w": 252,
+    "h": 38,
+    "text": "culture",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 744,
+    "y": 5510,
+    "w": 252,
+    "h": 38,
+    "text": "vibes",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 744,
+    "y": 5549,
+    "w": 252,
+    "h": 38,
+    "text": "fun",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > h2.h6-heading.utility-text-secondary",
+    "x": 1044,
+    "y": 5380,
+    "w": 252,
+    "h": 15,
+    "level": 2,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 1044,
+    "y": 5395,
+    "w": 252,
+    "h": 38,
+    "text": "travel",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 1044,
+    "y": 5434,
+    "w": 252,
+    "h": 38,
+    "text": "beach",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 1044,
+    "y": 5472,
+    "w": 252,
+    "h": 38,
+    "text": "night",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 1044,
+    "y": 5510,
+    "w": 252,
+    "h": 38,
+    "text": "sport",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-on-inverse",
+    "x": 1044,
+    "y": 5549,
+    "w": 252,
+    "h": 38,
+    "text": "chill",
+    "href": "/"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 4,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 78,
+    "controls": 43,
+    "total": 4
+   },
+   "groups": [
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 4,
+     "clipper": "details.faq-item",
+     "path": "div.faq-list > details.faq-item > div.faq-answer > p",
+     "text": "we keep it fresh! check our weekly trend roundups and street",
+     "cutMin": 20,
+     "cutMax": 20
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--5daa99d3--aemcoder.aem.live/",
+  "at": "2026-11-24T15:46:10.054Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5667,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.header-wrapper > div.header.block > a.skip-link",
+    "x": 24,
+    "y": -83,
+    "w": 168,
+    "h": 38,
+    "text": "skip to main content",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.site-header-bar > a.brand",
+    "x": 144,
+    "y": 25,
+    "w": 182,
+    "h": 32,
+    "text": "fashion blog",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.brand > span.icon.icon-logo > img",
+    "x": 144,
+    "y": 25,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.site-nav-item.site-nav-item-mega > a.site-nav-link > div",
+    "x": 604,
+    "y": 30,
+    "w": 45,
+    "h": 22,
+    "text": "Trends"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-nav-list > li.site-nav-item > a.site-nav-link",
+    "x": 684,
+    "y": 22,
+    "w": 65,
+    "h": 38,
+    "text": "about",
+    "href": "/fashion-trends-of-the-season"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-nav-list > li.site-nav-item > a.site-nav-link",
+    "x": 757,
+    "y": 22,
+    "w": 53,
+    "h": 38,
+    "text": "blog",
+    "href": "/blog"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.site-nav-item.site-nav-item-dropdown > div.site-nav-link > div",
+    "x": 830,
+    "y": 30,
+    "w": 54,
+    "h": 22,
+    "text": "Support"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-actions > p.button-wrapper > a.button.primary",
+    "x": 1177,
+    "y": 16,
+    "w": 119,
+    "h": 50,
+    "text": "subscribe",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-copy > div.hero-headline > h1#fresh-looks-bold-stories-real-life",
+    "x": 144,
+    "y": 211,
+    "w": 544,
+    "h": 246,
+    "level": 1,
+    "text": "fresh looks, bold stories, real life"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-copy > div.hero-lede > p",
+    "x": 144,
+    "y": 482,
+    "w": 544,
+    "h": 58,
+    "text": "Dive into our latest style adventures—see how young trendsetters own every momen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.actions > p.button-wrapper > a.button.primary",
+    "x": 144,
+    "y": 571,
+    "w": 110,
+    "h": 50,
+    "text": "see case",
+    "href": "/case-studies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.actions > p.button-wrapper > a.button.secondary",
+    "x": 270,
+    "y": 571,
+    "w": 117,
+    "h": 50,
+    "text": "all stories",
+    "href": "/fashion-insights"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-image > picture > img",
+    "x": 752,
+    "y": 234,
+    "w": 268,
+    "h": 179,
+    "text": "hip-hop dance style",
+    "file": "media_1805af835115e90e6f2179ba40218de7ea"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-image > picture > img",
+    "x": 1028,
+    "y": 234,
+    "w": 268,
+    "h": 179,
+    "text": "family on vacation",
+    "file": "media_185f4a5231c8e542de7eec6fb42dd435d6"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-image > picture > img",
+    "x": 752,
+    "y": 421,
+    "w": 268,
+    "h": 179,
+    "text": "music fans at concert",
+    "file": "media_106f8a3b75382523a6c09321d16df12740"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-media > picture > img",
+    "x": 144,
+    "y": 878,
+    "w": 564,
+    "h": 376,
+    "text": "thrilling adventure spots",
+    "file": "media_1f98c71cb1c3ef78f9f9df1aef344d1414"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 732,
+    "y": 937,
+    "w": 45,
+    "h": 26,
+    "text": "home",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 805,
+    "y": 937,
+    "w": 94,
+    "h": 26,
+    "text": "case studies",
+    "href": "/case-studies"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-copy > div.feature-headline > h2#fresh-looks-bold-moves-real-stories",
+    "x": 732,
+    "y": 994,
+    "w": 564,
+    "h": 132,
+    "level": 2,
+    "text": "fresh looks, bold moves, real stories"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-author > p > strong",
+    "x": 751,
+    "y": 1144,
+    "w": 86,
+    "h": 18,
+    "text": "Taylor Brooks"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-byline > div.feature-meta > p",
+    "x": 732,
+    "y": 1173,
+    "w": 564,
+    "h": 22,
+    "text": "June 12, 2024 • 4 min read"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-intro > div.gallery-title > h2#style-in-every-snapshot",
+    "x": 144,
+    "y": 1510,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "style in every snapshot"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-intro > div.gallery-sub > p",
+    "x": 144,
+    "y": 1566,
+    "w": 1152,
+    "h": 29,
+    "text": "Peek the latest looks in action"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-cell > picture > img",
+    "x": 144,
+    "y": 1723,
+    "w": 279,
+    "h": 279,
+    "text": "hip-hop dance",
+    "file": "media_1805af835115e90e6f2179ba40218de7ea"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-cell > picture > img",
+    "x": 435,
+    "y": 1723,
+    "w": 279,
+    "h": 279,
+    "text": "beach destination",
+    "file": "media_1f256fca58bb689e6094e29f99c257c014"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-cell > picture > img",
+    "x": 726,
+    "y": 1723,
+    "w": 279,
+    "h": 279,
+    "text": "concert crowd",
+    "file": "media_161f0314b8b9a4f9bf53529e0368032283"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-cell > picture > img",
+    "x": 1017,
+    "y": 1723,
+    "w": 279,
+    "h": 279,
+    "text": "campus life",
+    "file": "media_13b67ead525273200d9bde85e9c4206642"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-cell > picture > img",
+    "x": 144,
+    "y": 2014,
+    "w": 279,
+    "h": 279,
+    "text": "gaming tournaments",
+    "file": "media_199bada52174f0ef639c4c8f0b8e890f53"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-cell > picture > img",
+    "x": 435,
+    "y": 2014,
+    "w": 279,
+    "h": 279,
+    "text": "mobile game character",
+    "file": "media_18fcd9d26c7281938a8471f6b76c499935"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-cell > picture > img",
+    "x": 726,
+    "y": 2014,
+    "w": 279,
+    "h": 279,
+    "text": "fashion inspiration",
+    "file": "media_1797bcbc0b16f9fe57859d2fbec084e3c4"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-cell > picture > img",
+    "x": 1017,
+    "y": 2014,
+    "w": 279,
+    "h": 279,
+    "text": "campus tour",
+    "file": "media_1fdf3521b9a522011e0885e5a15fcdebf0"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-media > picture > img",
+    "x": 144,
+    "y": 2549,
+    "w": 568,
+    "h": 426,
+    "text": "alex rivera",
+    "file": "media_1805af835115e90e6f2179ba40218de7ea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-name > p > strong",
+    "x": 728,
+    "y": 2649,
+    "w": 106,
+    "h": 24,
+    "text": "Alex Rivera"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-who > div.testimonials-role > p",
+    "x": 728,
+    "y": 2677,
+    "w": 568,
+    "h": 26,
+    "text": "Streetwear Enthusiast"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-body > div.testimonials-quote > p",
+    "x": 728,
+    "y": 2734,
+    "w": 568,
+    "h": 96,
+    "text": "“Wearing new brands makes every day feel like a runway. I love mixing sporty vib"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials.block > div.testimonials-tabs > button#testimonials-6qa5to-tab-0",
+    "x": 144,
+    "y": 2975,
+    "w": 276,
+    "h": 82,
+    "text": "alex rivera streetwear enthusiast"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.testimonials-avatar > picture > img",
+    "x": 161,
+    "y": 2992,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "media_13f2625855c72c71bdba307baf2ec81d6f"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials.block > div.testimonials-tabs > button#testimonials-6qa5to-tab-1",
+    "x": 436,
+    "y": 2975,
+    "w": 276,
+    "h": 82,
+    "text": "taylor kim casual style blogger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.testimonials-avatar > picture > img",
+    "x": 453,
+    "y": 2992,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "media_131fe05464cde628f1eed33ec5aa4cd3a0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials.block > div.testimonials-tabs > button#testimonials-6qa5to-tab-2",
+    "x": 728,
+    "y": 2975,
+    "w": 276,
+    "h": 82,
+    "text": "jordan ellis trend spotter"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.testimonials-avatar > picture > img",
+    "x": 745,
+    "y": 2992,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "media_1faa229ca60d0d68de6b7ae18e1ed4f389"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials.block > div.testimonials-tabs > button#testimonials-6qa5to-tab-3",
+    "x": 1020,
+    "y": 2975,
+    "w": 276,
+    "h": 82,
+    "text": "morgan blake party scene curator"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.testimonials-avatar > picture > img",
+    "x": 1037,
+    "y": 2992,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "media_1ff09fc17146606016fcf66dda3db263a8"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.articles-intro > div.articles-title > h2#latest-articles",
+    "x": 144,
+    "y": 3313,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "latest articles"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.articles-intro > div.articles-sub > p",
+    "x": 144,
+    "y": 3369,
+    "w": 1152,
+    "h": 29,
+    "text": "Fresh looks, bold moves"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.articles.block > div.articles-grid > a.article-card",
+    "x": 144,
+    "y": 3461,
+    "w": 276,
+    "h": 300,
+    "text": "casual cool may 12 tennis style, redefined",
+    "href": "/blog/latest-trends-young-casual-fashion"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 145,
+    "y": 3462,
+    "w": 274,
+    "h": 171,
+    "text": "tennis style, redefined",
+    "file": "media_1805af835115e90e6f2179ba40218de7ea"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#tennis-style-redefined",
+    "x": 169,
+    "y": 3697,
+    "w": 226,
+    "h": 40,
+    "level": 3,
+    "text": "tennis style, redefined"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.articles.block > div.articles-grid > a.article-card",
+    "x": 436,
+    "y": 3461,
+    "w": 276,
+    "h": 300,
+    "text": "beach vibes may 10 sunkissed and effortless",
+    "href": "/blog/fashion-trends-young-culture"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 437,
+    "y": 3462,
+    "w": 274,
+    "h": 171,
+    "text": "sunkissed and effortless",
+    "file": "media_123877e46ddefaaa293f472e393d25ce73"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#sunkissed-and-effortless",
+    "x": 461,
+    "y": 3697,
+    "w": 226,
+    "h": 40,
+    "level": 3,
+    "text": "sunkissed and effortless"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.articles.block > div.articles-grid > a.article-card",
+    "x": 728,
+    "y": 3461,
+    "w": 276,
+    "h": 300,
+    "text": "night out may 8 party fits that pop",
+    "href": "/blog/fashion-trends-young-style"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 729,
+    "y": 3462,
+    "w": 274,
+    "h": 171,
+    "text": "party fits that pop",
+    "file": "media_185f4a5231c8e542de7eec6fb42dd435d6"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#party-fits-that-pop",
+    "x": 753,
+    "y": 3697,
+    "w": 226,
+    "h": 40,
+    "level": 3,
+    "text": "party fits that pop"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.articles.block > div.articles-grid > a.article-card",
+    "x": 1020,
+    "y": 3461,
+    "w": 276,
+    "h": 300,
+    "text": "sport mode may 5 game on, style up",
+    "href": "/blog/fashion-blog-post"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 1021,
+    "y": 3462,
+    "w": 274,
+    "h": 171,
+    "text": "game on, style up",
+    "file": "media_18fcd9d26c7281938a8471f6b76c499935"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#game-on-style-up",
+    "x": 1045,
+    "y": 3697,
+    "w": 226,
+    "h": 40,
+    "level": 3,
+    "text": "game on, style up"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-intro > div.faq-title > h2#got-questions-weve-got-answers",
+    "x": 144,
+    "y": 4017,
+    "w": 544,
+    "h": 132,
+    "level": 2,
+    "text": "got questions? we've got answers."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-intro > div.faq-lede > p",
+    "x": 144,
+    "y": 4165,
+    "w": 544,
+    "h": 29,
+    "text": "Fashion FAQs, answered fast"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-head > div#faq-2q1qtv-q-0 > p",
+    "x": 785,
+    "y": 4042,
+    "w": 264,
+    "h": 29,
+    "text": "How do I spot the latest trends?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-head > button.faq-toggle",
+    "x": 1243,
+    "y": 4047,
+    "w": 20,
+    "h": 20,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-head > button.faq-toggle",
+    "x": 1243,
+    "y": 4047,
+    "w": 20,
+    "h": 20,
+    "label": "how do i spot the latest trends?",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-head > div#faq-2q1qtv-q-1 > p",
+    "x": 785,
+    "y": 4129,
+    "w": 260,
+    "h": 29,
+    "text": "Can I share my own outfit pics?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-head > button.faq-toggle",
+    "x": 1243,
+    "y": 4134,
+    "w": 20,
+    "h": 20,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-head > button.faq-toggle",
+    "x": 1243,
+    "y": 4134,
+    "w": 20,
+    "h": 20,
+    "label": "can i share my own outfit pics?",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-head > div#faq-2q1qtv-q-2 > p",
+    "x": 785,
+    "y": 4216,
+    "w": 299,
+    "h": 29,
+    "text": "Where do you find your style inspo?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-head > button.faq-toggle",
+    "x": 1243,
+    "y": 4220,
+    "w": 20,
+    "h": 20,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-head > button.faq-toggle",
+    "x": 1243,
+    "y": 4220,
+    "w": 20,
+    "h": 20,
+    "label": "where do you find your style inspo?",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-head > div#faq-2q1qtv-q-3 > p",
+    "x": 785,
+    "y": 4303,
+    "w": 268,
+    "h": 29,
+    "text": "How can I join your community?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-head > button.faq-toggle",
+    "x": 1243,
+    "y": 4307,
+    "w": 20,
+    "h": 20,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-head > button.faq-toggle",
+    "x": 1243,
+    "y": 4307,
+    "w": 20,
+    "h": 20,
+    "label": "how can i join your community?",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-bg > picture > img",
+    "x": 144,
+    "y": 4613,
+    "w": 1152,
+    "h": 559,
+    "text": "young trendsetters at a networking event",
+    "file": "media_1fb9ccddf04c237a7ce764f1710d609fa7"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-body > div.cta-headline > h2#fresh-looks-bold-stories-real-life-1",
+    "x": 208,
+    "y": 4677,
+    "w": 544,
+    "h": 246,
+    "level": 2,
+    "text": "fresh looks, bold stories, real life"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-body > div.cta-lede > p",
+    "x": 208,
+    "y": 4939,
+    "w": 544,
+    "h": 86,
+    "text": "Dive into our latest case study: see how young trendsetters rock new brands from"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.actions > p.button-wrapper > a.button.primary",
+    "x": 208,
+    "y": 5057,
+    "w": 115,
+    "h": 50,
+    "text": "see more",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container.site-footer-grid > div.site-footer-brand > a.brand.brand-footer",
+    "x": 144,
+    "y": 5380,
+    "w": 182,
+    "h": 32,
+    "text": "fashion blog",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.brand.brand-footer > span.icon.icon-logo > img",
+    "x": 144,
+    "y": 5380,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "logo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a.social-link",
+    "x": 144,
+    "y": 5551,
+    "w": 36,
+    "h": 36,
+    "text": "facebook",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.social-link > span.icon.icon-facebook > img",
+    "x": 154,
+    "y": 5561,
+    "w": 16,
+    "h": 16,
+    "text": "",
+    "file": "facebook"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a.social-link",
+    "x": 192,
+    "y": 5551,
+    "w": 36,
+    "h": 36,
+    "text": "instagram",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.social-link > span.icon.icon-instagram > img",
+    "x": 202,
+    "y": 5561,
+    "w": 16,
+    "h": 16,
+    "text": "",
+    "file": "instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a.social-link",
+    "x": 240,
+    "y": 5551,
+    "w": 36,
+    "h": 36,
+    "text": "x",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.social-link > span.icon.icon-twitter-x > img",
+    "x": 250,
+    "y": 5561,
+    "w": 16,
+    "h": 16,
+    "text": "",
+    "file": "twitter-x"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a.social-link",
+    "x": 288,
+    "y": 5551,
+    "w": 36,
+    "h": 36,
+    "text": "linkedin",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.social-link > span.icon.icon-linkedin > img",
+    "x": 298,
+    "y": 5561,
+    "w": 16,
+    "h": 16,
+    "text": "",
+    "file": "linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a.social-link",
+    "x": 336,
+    "y": 5551,
+    "w": 36,
+    "h": 36,
+    "text": "youtube",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.social-link > span.icon.icon-youtube > img",
+    "x": 346,
+    "y": 5561,
+    "w": 16,
+    "h": 16,
+    "text": "",
+    "file": "youtube"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container.site-footer-grid > nav > h2#trends",
+    "x": 444,
+    "y": 5380,
+    "w": 252,
+    "h": 15,
+    "level": 2,
+    "text": "trends"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 444,
+    "y": 5395,
+    "w": 252,
+    "h": 38,
+    "text": "style",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 444,
+    "y": 5434,
+    "w": 252,
+    "h": 38,
+    "text": "looks",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 444,
+    "y": 5472,
+    "w": 252,
+    "h": 38,
+    "text": "events",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 444,
+    "y": 5510,
+    "w": 252,
+    "h": 38,
+    "text": "brands",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 444,
+    "y": 5549,
+    "w": 252,
+    "h": 38,
+    "text": "tips",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container.site-footer-grid > nav > h2#inspire",
+    "x": 744,
+    "y": 5380,
+    "w": 252,
+    "h": 15,
+    "level": 2,
+    "text": "inspire"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 744,
+    "y": 5395,
+    "w": 252,
+    "h": 38,
+    "text": "stories",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 744,
+    "y": 5434,
+    "w": 252,
+    "h": 38,
+    "text": "people",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 744,
+    "y": 5472,
+    "w": 252,
+    "h": 38,
+    "text": "culture",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 744,
+    "y": 5510,
+    "w": 252,
+    "h": 38,
+    "text": "vibes",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 744,
+    "y": 5549,
+    "w": 252,
+    "h": 38,
+    "text": "fun",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container.site-footer-grid > nav > h2#explore",
+    "x": 1044,
+    "y": 5380,
+    "w": 252,
+    "h": 15,
+    "level": 2,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 1044,
+    "y": 5395,
+    "w": 252,
+    "h": 38,
+    "text": "travel",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 1044,
+    "y": 5434,
+    "w": 252,
+    "h": 38,
+    "text": "beach",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 1044,
+    "y": 5472,
+    "w": 252,
+    "h": 38,
+    "text": "night",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 1044,
+    "y": 5510,
+    "w": 252,
+    "h": 38,
+    "text": "sport",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.site-footer-link",
+    "x": 1044,
+    "y": 5549,
+    "w": 252,
+    "h": 38,
+    "text": "chill",
+    "href": "/"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 72,
+    "controls": 43,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "fresh looks, bold stories, real life",
+   "variable": false,
+   "origin": {
+    "link": 4,
+    "button": 0,
+    "text": 1,
+    "image": 4
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "fresh looks, bold moves, real stories",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "style in every snapshot",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 4,
+    "text": 4,
+    "image": 13
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 4,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 13,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "latest articles",
+   "variable": false,
+   "origin": {
+    "link": 4,
+    "button": 0,
+    "text": 1,
+    "image": 4
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "tennis style, redefined",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "sunkissed and effortless",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "party fits that pop",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "game on, style up",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "got questions? we've got answers.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 4,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT TEXT"
+   ]
+  },
+  {
+   "index": 10,
+   "heading": "fresh looks, bold stories, real life",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"got questions? we've got answers.\": 1 origin → 5 served visible",
+   "band": 9,
+   "origin": 1,
+   "eds": 5,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 1,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 40,
+    "y": -890,
+    "w": 136,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 34,
+    "w": 142,
+    "h": 14
+   },
+   {
+    "x": 604,
+    "y": 32,
+    "w": 45,
+    "h": 18
+   },
+   {
+    "x": 696,
+    "y": 32,
+    "w": 41,
+    "h": 18
+   },
+   {
+    "x": 769,
+    "y": 32,
+    "w": 29,
+    "h": 18
+   },
+   {
+    "x": 830,
+    "y": 32,
+    "w": 54,
+    "h": 18
+   },
+   {
+    "x": 1203,
+    "y": 32,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 214,
+    "w": 532,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 276,
+    "w": 206,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 338,
+    "w": 534,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 399,
+    "w": 156,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 485,
+    "w": 536,
+    "h": 22
+   },
+   {
+    "x": 144,
+    "y": 514,
+    "w": 441,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 587,
+    "w": 58,
+    "h": 18
+   },
+   {
+    "x": 296,
+    "y": 587,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 732,
+    "y": 939,
+    "w": 45,
+    "h": 20
+   },
+   {
+    "x": 805,
+    "y": 939,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 732,
+    "y": 997,
+    "w": 555,
+    "h": 38
+   },
+   {
+    "x": 732,
+    "y": 1041,
+    "w": 360,
+    "h": 38
+   },
+   {
+    "x": 732,
+    "y": 1085,
+    "w": 227,
+    "h": 38
+   },
+   {
+    "x": 732,
+    "y": 1144,
+    "w": 16,
+    "h": 18
+   },
+   {
+    "x": 752,
+    "y": 1144,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 732,
+    "y": 1175,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 822,
+    "y": 1175,
+    "w": 4,
+    "h": 18
+   },
+   {
+    "x": 830,
+    "y": 1175,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 350,
+    "y": 1513,
+    "w": 740,
+    "h": 38
+   },
+   {
+    "x": 599,
+    "y": 1569,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 728,
+    "y": 2649,
+    "w": 106,
+    "h": 24
+   },
+   {
+    "x": 728,
+    "y": 2679,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 728,
+    "y": 2738,
+    "w": 564,
+    "h": 24
+   },
+   {
+    "x": 728,
+    "y": 2770,
+    "w": 538,
+    "h": 24
+   },
+   {
+    "x": 728,
+    "y": 2802,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 217,
+    "y": 2996,
+    "w": 76,
+    "h": 16
+   },
+   {
+    "x": 217,
+    "y": 3019,
+    "w": 137,
+    "h": 16
+   },
+   {
+    "x": 509,
+    "y": 2996,
+    "w": 71,
+    "h": 16
+   },
+   {
+    "x": 509,
+    "y": 3019,
+    "w": 131,
+    "h": 16
+   },
+   {
+    "x": 801,
+    "y": 2996,
+    "w": 79,
+    "h": 16
+   },
+   {
+    "x": 801,
+    "y": 3019,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 1093,
+    "y": 2996,
+    "w": 92,
+    "h": 16
+   },
+   {
+    "x": 1093,
+    "y": 3019,
+    "w": 127,
+    "h": 16
+   },
+   {
+    "x": 485,
+    "y": 3316,
+    "w": 471,
+    "h": 38
+   },
+   {
+    "x": 622,
+    "y": 3372,
+    "w": 196,
+    "h": 22
+   },
+   {
+    "x": 181,
+    "y": 3664,
+    "w": 92,
+    "h": 15
+   },
+   {
+    "x": 297,
+    "y": 3662,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 169,
+    "y": 3697,
+    "w": 175,
+    "h": 18
+   },
+   {
+    "x": 169,
+    "y": 3717,
+    "w": 139,
+    "h": 18
+   },
+   {
+    "x": 473,
+    "y": 3664,
+    "w": 84,
+    "h": 15
+   },
+   {
+    "x": 581,
+    "y": 3662,
+    "w": 45,
+    "h": 18
+   },
+   {
+    "x": 461,
+    "y": 3697,
+    "w": 199,
+    "h": 18
+   },
+   {
+    "x": 461,
+    "y": 3717,
+    "w": 154,
+    "h": 18
+   },
+   {
+    "x": 765,
+    "y": 3664,
+    "w": 71,
+    "h": 15
+   },
+   {
+    "x": 860,
+    "y": 3662,
+    "w": 38,
+    "h": 18
+   },
+   {
+    "x": 753,
+    "y": 3697,
+    "w": 205,
+    "h": 18
+   },
+   {
+    "x": 753,
+    "y": 3717,
+    "w": 51,
+    "h": 18
+   },
+   {
+    "x": 1057,
+    "y": 3664,
+    "w": 86,
+    "h": 15
+   },
+   {
+    "x": 1167,
+    "y": 3662,
+    "w": 38,
+    "h": 18
+   },
+   {
+    "x": 1045,
+    "y": 3697,
+    "w": 202,
+    "h": 18
+   },
+   {
+    "x": 1045,
+    "y": 3717,
+    "w": 34,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 4020,
+    "w": 466,
+    "h": 38
+   },
+   {
+    "x": 144,
+    "y": 4064,
+    "w": 293,
+    "h": 38
+   },
+   {
+    "x": 144,
+    "y": 4108,
+    "w": 281,
+    "h": 38
+   },
+   {
+    "x": 144,
+    "y": 4168,
+    "w": 235,
+    "h": 22
+   },
+   {
+    "x": 785,
+    "y": 4045,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 785,
+    "y": 4132,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 785,
+    "y": 4219,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 785,
+    "y": 4306,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 208,
+    "y": 4680,
+    "w": 532,
+    "h": 55
+   },
+   {
+    "x": 208,
+    "y": 4741,
+    "w": 206,
+    "h": 55
+   },
+   {
+    "x": 208,
+    "y": 4803,
+    "w": 534,
+    "h": 55
+   },
+   {
+    "x": 208,
+    "y": 4864,
+    "w": 156,
+    "h": 55
+   },
+   {
+    "x": 208,
+    "y": 4942,
+    "w": 523,
+    "h": 22
+   },
+   {
+    "x": 208,
+    "y": 4971,
+    "w": 527,
+    "h": 22
+   },
+   {
+    "x": 208,
+    "y": 5000,
+    "w": 366,
+    "h": 22
+   },
+   {
+    "x": 234,
+    "y": 5073,
+    "w": 63,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 5389,
+    "w": 142,
+    "h": 14
+   },
+   {
+    "x": 444,
+    "y": 5380,
+    "w": 80,
+    "h": 14
+   },
+   {
+    "x": 444,
+    "y": 5405,
+    "w": 33,
+    "h": 18
+   },
+   {
+    "x": 444,
+    "y": 5444,
+    "w": 38,
+    "h": 18
+   },
+   {
+    "x": 444,
+    "y": 5482,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 444,
+    "y": 5520,
+    "w": 45,
+    "h": 18
+   },
+   {
+    "x": 444,
+    "y": 5559,
+    "w": 27,
+    "h": 18
+   },
+   {
+    "x": 744,
+    "y": 5380,
+    "w": 80,
+    "h": 14
+   },
+   {
+    "x": 744,
+    "y": 5405,
+    "w": 45,
+    "h": 18
+   },
+   {
+    "x": 744,
+    "y": 5444,
+    "w": 45,
+    "h": 18
+   },
+   {
+    "x": 744,
+    "y": 5482,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 744,
+    "y": 5520,
+    "w": 36,
+    "h": 18
+   },
+   {
+    "x": 744,
+    "y": 5559,
+    "w": 24,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 5380,
+    "w": 93,
+    "h": 14
+   },
+   {
+    "x": 1044,
+    "y": 5405,
+    "w": 38,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 5444,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 5482,
+    "w": 36,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 5520,
+    "w": 36,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 5559,
+    "w": 29,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 40,
+    "y": -73,
+    "w": 136,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 34,
+    "w": 142,
+    "h": 14
+   },
+   {
+    "x": 604,
+    "y": 32,
+    "w": 45,
+    "h": 18
+   },
+   {
+    "x": 696,
+    "y": 32,
+    "w": 41,
+    "h": 18
+   },
+   {
+    "x": 769,
+    "y": 32,
+    "w": 29,
+    "h": 18
+   },
+   {
+    "x": 830,
+    "y": 32,
+    "w": 54,
+    "h": 18
+   },
+   {
+    "x": 1203,
+    "y": 32,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 214,
+    "w": 532,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 276,
+    "w": 206,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 338,
+    "w": 534,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 399,
+    "w": 156,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 485,
+    "w": 536,
+    "h": 22
+   },
+   {
+    "x": 144,
+    "y": 514,
+    "w": 441,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 587,
+    "w": 58,
+    "h": 18
+   },
+   {
+    "x": 296,
+    "y": 587,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 732,
+    "y": 939,
+    "w": 45,
+    "h": 20
+   },
+   {
+    "x": 805,
+    "y": 939,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 732,
+    "y": 997,
+    "w": 555,
+    "h": 38
+   },
+   {
+    "x": 732,
+    "y": 1041,
+    "w": 360,
+    "h": 38
+   },
+   {
+    "x": 732,
+    "y": 1085,
+    "w": 227,
+    "h": 38
+   },
+   {
+    "x": 732,
+    "y": 1144,
+    "w": 19,
+    "h": 18
+   },
+   {
+    "x": 751,
+    "y": 1144,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 732,
+    "y": 1175,
+    "w": 163,
+    "h": 18
+   },
+   {
+    "x": 350,
+    "y": 1513,
+    "w": 740,
+    "h": 38
+   },
+   {
+    "x": 599,
+    "y": 1569,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 728,
+    "y": 2649,
+    "w": 106,
+    "h": 24
+   },
+   {
+    "x": 728,
+    "y": 2679,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 728,
+    "y": 2738,
+    "w": 564,
+    "h": 24
+   },
+   {
+    "x": 728,
+    "y": 2770,
+    "w": 538,
+    "h": 24
+   },
+   {
+    "x": 728,
+    "y": 2802,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 217,
+    "y": 2996,
+    "w": 76,
+    "h": 16
+   },
+   {
+    "x": 217,
+    "y": 3019,
+    "w": 137,
+    "h": 16
+   },
+   {
+    "x": 509,
+    "y": 2996,
+    "w": 71,
+    "h": 16
+   },
+   {
+    "x": 509,
+    "y": 3019,
+    "w": 131,
+    "h": 16
+   },
+   {
+    "x": 801,
+    "y": 2996,
+    "w": 79,
+    "h": 16
+   },
+   {
+    "x": 801,
+    "y": 3019,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 1093,
+    "y": 2996,
+    "w": 92,
+    "h": 16
+   },
+   {
+    "x": 1093,
+    "y": 3019,
+    "w": 127,
+    "h": 16
+   },
+   {
+    "x": 485,
+    "y": 3316,
+    "w": 471,
+    "h": 38
+   },
+   {
+    "x": 622,
+    "y": 3372,
+    "w": 196,
+    "h": 22
+   },
+   {
+    "x": 181,
+    "y": 3664,
+    "w": 92,
+    "h": 15
+   },
+   {
+    "x": 297,
+    "y": 3662,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 169,
+    "y": 3697,
+    "w": 175,
+    "h": 18
+   },
+   {
+    "x": 169,
+    "y": 3717,
+    "w": 139,
+    "h": 18
+   },
+   {
+    "x": 473,
+    "y": 3664,
+    "w": 84,
+    "h": 15
+   },
+   {
+    "x": 581,
+    "y": 3662,
+    "w": 45,
+    "h": 18
+   },
+   {
+    "x": 461,
+    "y": 3697,
+    "w": 199,
+    "h": 18
+   },
+   {
+    "x": 461,
+    "y": 3717,
+    "w": 154,
+    "h": 18
+   },
+   {
+    "x": 765,
+    "y": 3664,
+    "w": 71,
+    "h": 15
+   },
+   {
+    "x": 860,
+    "y": 3662,
+    "w": 38,
+    "h": 18
+   },
+   {
+    "x": 753,
+    "y": 3697,
+    "w": 205,
+    "h": 18
+   },
+   {
+    "x": 753,
+    "y": 3717,
+    "w": 51,
+    "h": 18
+   },
+   {
+    "x": 1057,
+    "y": 3664,
+    "w": 86,
+    "h": 15
+   },
+   {
+    "x": 1167,
+    "y": 3662,
+    "w": 38,
+    "h": 18
+   },
+   {
+    "x": 1045,
+    "y": 3697,
+    "w": 202,
+    "h": 18
+   },
+   {
+    "x": 1045,
+    "y": 3717,
+    "w": 34,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 4020,
+    "w": 466,
+    "h": 38
+   },
+   {
+    "x": 144,
+    "y": 4064,
+    "w": 293,
+    "h": 38
+   },
+   {
+    "x": 144,
+    "y": 4108,
+    "w": 281,
+    "h": 38
+   },
+   {
+    "x": 144,
+    "y": 4168,
+    "w": 235,
+    "h": 22
+   },
+   {
+    "x": 785,
+    "y": 4045,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 785,
+    "y": 4132,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 785,
+    "y": 4219,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 785,
+    "y": 4306,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 208,
+    "y": 4680,
+    "w": 532,
+    "h": 55
+   },
+   {
+    "x": 208,
+    "y": 4741,
+    "w": 206,
+    "h": 55
+   },
+   {
+    "x": 208,
+    "y": 4803,
+    "w": 534,
+    "h": 55
+   },
+   {
+    "x": 208,
+    "y": 4864,
+    "w": 156,
+    "h": 55
+   },
+   {
+    "x": 208,
+    "y": 4942,
+    "w": 523,
+    "h": 22
+   },
+   {
+    "x": 208,
+    "y": 4971,
+    "w": 527,
+    "h": 22
+   },
+   {
+    "x": 208,
+    "y": 5000,
+    "w": 366,
+    "h": 22
+   },
+   {
+    "x": 234,
+    "y": 5073,
+    "w": 63,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 5389,
+    "w": 142,
+    "h": 14
+   },
+   {
+    "x": 444,
+    "y": 5380,
+    "w": 80,
+    "h": 14
+   },
+   {
+    "x": 444,
+    "y": 5405,
+    "w": 33,
+    "h": 18
+   },
+   {
+    "x": 444,
+    "y": 5444,
+    "w": 38,
+    "h": 18
+   },
+   {
+    "x": 444,
+    "y": 5482,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 444,
+    "y": 5520,
+    "w": 45,
+    "h": 18
+   },
+   {
+    "x": 444,
+    "y": 5559,
+    "w": 27,
+    "h": 18
+   },
+   {
+    "x": 744,
+    "y": 5380,
+    "w": 80,
+    "h": 14
+   },
+   {
+    "x": 744,
+    "y": 5405,
+    "w": 45,
+    "h": 18
+   },
+   {
+    "x": 744,
+    "y": 5444,
+    "w": 45,
+    "h": 18
+   },
+   {
+    "x": 744,
+    "y": 5482,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 744,
+    "y": 5520,
+    "w": 36,
+    "h": 18
+   },
+   {
+    "x": 744,
+    "y": 5559,
+    "w": 24,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 5380,
+    "w": 93,
+    "h": 14
+   },
+   {
+    "x": 1044,
+    "y": 5405,
+    "w": 38,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 5444,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 5482,
+    "w": 36,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 5520,
+    "w": 36,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 5559,
+    "w": 29,
+    "h": 18
+   }
+  ]
+ }
+}

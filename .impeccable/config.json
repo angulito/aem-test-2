@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "instrument sans",
+        "createdAt": "2026-11-24T15:58:26.823Z",
+        "reason": "same-design replica: Instrument Sans is the source site's captured body face (stardust/current/assets/css/site.css @font-face); changing it would break fidelity"
+      }
+    ]
+  }
+}

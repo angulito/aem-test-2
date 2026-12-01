@@ -1,0 +1,4 @@
+clip-probe http://localhost:8791/index-proposed.html @ 360px — docH 10074, 74 text nodes, 42 controls (HTTP 200, chrome)
+  🔴 TEXT HIDDEN            ×4     in details.faq__item  div.faq__list > details.faq__item > div.faq__a > p  "we keep it fresh! check our weekly trend roundups and street"  cut 20px
+Clipped: 4 (text clipped 0, text hidden 4, controls hidden 0, controls clipped 0; advisory: clamped 0, collapsed 0, scroll-hidden 0, horizontal 0)
+json → stardust/replica/gates/index-360/clip-iter1.json

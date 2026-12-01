@@ -1,0 +1,13 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.wknd-trendsetters.site/ (live side from cache stardust/replica/gates/index-1440/chrome-live.json, probed 2026-11-24T14:52:47.841Z — delete the file to re-probe)
+  build: http://localhost:8791/index-proposed.html
+
+■ header: ✓ parity — 6 paired of 6/6 texts, 3/3 icons
+  region live:  div.navbar — auto-detected (no usable <header> landmark), box 0,0 1440×83; selector body > div
+  region build: div.site-header — auto-detected (no usable <header> landmark), box 0,0 1440×83; selector body > div
+
+■ footer: ✓ parity — 19 paired of 19/19 texts, 6/6 icons
+  region live:  footer.footer.inverse-footer — outermost <footer>, box 0,5300 1440×367; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,5300 1440×367; selector body > footer
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

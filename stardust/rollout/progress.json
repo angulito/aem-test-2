@@ -1,0 +1,120 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "landing"
+      ],
+      "startedAt": "2026-11-24T15:13:09Z",
+      "pages": 0,
+      "blocks": 2,
+      "endedAt": "2026-11-24T15:25:32Z",
+      "gates": {
+        "360": {
+          "header": "0%",
+          "footer": "0.53%"
+        },
+        "1440": {
+          "header": "0%",
+          "footer": "0.32%"
+        },
+        "crop": "local dev server vs prototype; published re-gate at archetype + final",
+        "chrome": "header contract checked locally"
+      },
+      "verdict": "foundation: files 31, lint ok, nav/footer live yes, header band 1440 0% / 360 0%, footer band 1440 0.32% / 360 0.53%"
+    },
+    "archetype-landing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "landing"
+      ],
+      "startedAt": "2026-11-24T15:25:49.412Z",
+      "pages": 1,
+      "blocks": 7,
+      "endedAt": "2026-11-24T15:41:33.969Z",
+      "gates": {
+        "360": {
+          "archetype": "0.19%",
+          "heightDelta": 0,
+          "label": "eds2"
+        },
+        "1440": {
+          "archetype": "0.01%",
+          "heightDelta": 0,
+          "label": "eds1"
+        },
+        "crop": "header/footer per foundation",
+        "chrome": "2 advisory header deltas (subscribe inner div, skip link)"
+      },
+      "verdict": "archetype-landing: pages 1/1 live, blocks 7, gate 1440 0.01% Δh 0 / 360 0.19% Δh 0 (local code + preview content), requests 0"
+    },
+    "landing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "landing"
+      ],
+      "startedAt": "2026-11-24T15:41:53.170Z",
+      "pages": 1,
+      "blocks": 7,
+      "endedAt": "2026-11-24T15:44:23.500Z",
+      "gates": {
+        "360": {
+          "archetype": "0.19%",
+          "heightDelta": 0
+        },
+        "1440": {
+          "archetype": "0.01%",
+          "heightDelta": 0
+        },
+        "crop": "n/a (no siblings)",
+        "chrome": "as archetype"
+      },
+      "verdict": "landing: pages 1/1 live, blocks 7, gate 1440 0.01% / 360 0.19%, requests 0 (archetype only; 0 siblings in scope)"
+    },
+    "gate-all": {
+      "status": "done",
+      "kind": "final",
+      "startedAt": "2026-11-24T15:44:33.666Z",
+      "pages": 1,
+      "endedAt": "2026-11-24T15:53:09.839Z",
+      "gates": {
+        "360": {
+          "index": "0.19%",
+          "heightDelta": 0,
+          "clip": 0,
+          "overflow": "ok"
+        },
+        "1440": {
+          "index": "0.01%",
+          "heightDelta": 0,
+          "clip": 0,
+          "overflow": "ok"
+        },
+        "chrome": "header 2 advisory deltas (Subscribe inner-div pairing, skip link); footer parity"
+      },
+      "verdict": "gate-all: 1/1 PASS published origin — 1440 0.01% Δh 0 / 360 0.19% Δh 0; wide 2560: 1 PASS"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "startedAt": "2026-11-24T15:55:17.854Z",
+      "endedAt": "2026-11-24T15:55:17.854Z",
+      "pages": 1,
+      "gates": {
+        "360": {
+          "index": "0.19%",
+          "heightDelta": 0
+        },
+        "1440": {
+          "index": "0.01%",
+          "heightDelta": 0
+        },
+        "chrome": "chrome-compare published: 0 errors, 0 warnings (replica profile, 360+1440)"
+      },
+      "verdict": "final: freeze check unchanged; 0 foundation requests; coverage --gate 1440+360 applied; header parity 0 on live host; DA library published"
+    }
+  }
+}

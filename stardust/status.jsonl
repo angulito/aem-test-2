@@ -1,0 +1,43 @@
+{"ts":"2026-11-24T14:46:50Z","skill":"stardust:replica","phase":"extract","event":"start","detail":"extract --single --dynamics https://www.wknd-trendsetters.site/"}
+{"ts":"2026-11-24T14:48:19Z","skill":"stardust:replica","phase":"extract","event":"end","detail":"1/1 page live (index, 200, medium 2500ms); vision ok; census 1440+360; dynamics reach: 1 data endpoint","artifact":"stardust/current/"}
+{"ts":"2026-11-24T14:48:31Z","skill":"stardust:replica","phase":"preserve-direction","event":"start","detail":"bounded-single promotion + register + dynamics triage"}
+{"ts":"2026-11-24T14:51:06Z","skill":"stardust:dynamics","phase":"triage","event":"end","detail":"4 rows dispositioned (1 embed-passthrough off, 3 rebuild-native); martech scaffolded off"}
+{"ts":"2026-11-24T14:51:23Z","skill":"stardust:replica","phase":"preserve-direction","event":"end","detail":"bounded-single spec; register empty (pure replica); dynamics 4 rows dispositioned; martech scaffolded off","artifact":"stardust/direction.md"}
+{"ts":"2026-11-24T14:51:35Z","skill":"stardust:replica","phase":"recreate","event":"start","detail":"archetype index (landing): source-spec capture 1440,360 then prototype"}
+{"ts":"2026-11-24T14:57:26Z","skill":"stardust:replica","phase":"recreate","event":"end","detail":"index prototype authored; source-spec compare 0 deltas at 1440 and 360","artifact":"stardust/prototypes/index-proposed.html"}
+{"ts":"2026-11-24T14:57:39Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"index @1440,360 full rounds"}
+{"ts":"2026-11-24T15:09:47Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"index 1440: pixel 0.00% Δh 0 clip 0 content 0 PASS · 360: pixel 0.10% Δh 0 overflow ok clip 0 PASS (R1 residual accepted) · cap-probe PASS@2560 · motion 11/0/0 · gate-all prototype 1/1 both widths","artifact":"stardust/replica/progress.json"}
+{"ts":"2026-11-24T15:10:03Z","skill":"stardust:replica","phase":"handoff","event":"start","detail":"migrate → deploy → rollout for the home page (single page, publish)"}
+{"ts":"2026-11-24T15:11:07Z","skill":"stardust:migrate","phase":"plan","event":"start","detail":"archetype-only: index (landing), no siblings"}
+{"ts":"2026-11-24T15:11:10Z","skill":"stardust:migrate","phase":"plan","event":"end","detail":"1 page: index → index.html (Path A approved archetype), 0 collisions"}
+{"ts":"2026-11-24T15:11:10Z","skill":"stardust:migrate","phase":"render","event":"start","detail":"index"}
+{"ts":"2026-11-24T15:11:24Z","skill":"stardust:migrate","phase":"render","event":"end","detail":"index → stardust/migrated/index.html (25 assets, 7 sections, 21 out-of-scope links)","artifact":"stardust/migrated/index.html"}
+{"ts":"2026-11-24T15:11:39Z","skill":"stardust:migrate","phase":"assets","event":"start"}
+{"ts":"2026-11-24T15:11:40Z","skill":"stardust:migrate","phase":"assets","event":"end","detail":"robots.txt + sitemap.xml (1 url); 25 assets bundled"}
+{"ts":"2026-11-24T15:11:42Z","skill":"stardust:migrate","phase":"state-and-report","event":"start"}
+{"ts":"2026-11-24T15:11:48Z","skill":"stardust:migrate","phase":"state-and-report","event":"end","detail":"1 page migrated (index); 0 refused"}
+{"ts":"2026-11-24T15:11:58Z","skill":"stardust:rollout","phase":"A-inventory","event":"start"}
+{"ts":"2026-11-24T15:12:09Z","skill":"stardust:rollout","phase":"A-inventory","event":"end","detail":"1 page, 1 template (index/landing)","artifact":"stardust/rollout/coverage/pages.json"}
+{"ts":"2026-11-24T15:12:09Z","skill":"stardust:rollout","phase":"B-block","event":"start"}
+{"ts":"2026-11-24T15:12:14Z","skill":"stardust:rollout","phase":"B-block","event":"end","detail":"7 distinct blocks, 1 representative page","artifact":"stardust/rollout/plan.json"}
+{"ts":"2026-11-24T15:12:14Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"start"}
+{"ts":"2026-11-24T15:12:40Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"end","detail":"1 finding (cf beacon → martech disabled); tabs/faq/nav rebuild-native","artifact":"stardust/dynamic-features.md"}
+{"ts":"2026-11-24T15:13:09Z","skill":"stardust:rollout","phase":"C-deliver","event":"start","detail":"units: foundation, archetype(landing), cluster(landing), gate-all, final"}
+{"ts":"2026-11-24T15:55:17Z","skill":"stardust:rollout","phase":"C-deliver","event":"end","detail":"1/1 live; published gate 1440 0.01% Δh0 / 360 0.19% Δh0 PASS; header parity 0","artifact":"stardust/rollout/progress.json"}
+{"ts":"2026-11-24T15:55:30Z","skill":"stardust:rollout","phase":"D-site","event":"start"}
+{"ts":"2026-11-24T15:55:36Z","skill":"stardust:rollout","phase":"D-site","event":"end","detail":"sitemap served 1 = assembled 1; no redirects needed; / 200","artifact":"stardust/rollout/site/sitemap.xml"}
+{"ts":"2026-11-24T15:55:39Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"start"}
+{"ts":"2026-11-24T15:56:43Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"end","detail":"parity 7/7 PASS (tabs, faq, nav, martech gated)","artifact":"stardust/dynamics/parity.json"}
+{"ts":"2026-11-24T15:56:54Z","skill":"stardust:rollout","phase":"E-full-site","event":"start"}
+{"ts":"2026-11-24T15:57:02Z","skill":"stardust:rollout","phase":"E-full-site","event":"end","detail":"1/1 verified"}
+{"ts":"2026-11-24T15:57:02Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"start"}
+{"ts":"2026-11-24T15:57:20Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"end","detail":"12 hrefs 200; 11 out-of-scope targets repointed to source"}
+{"ts":"2026-11-24T15:57:21Z","skill":"stardust:rollout","phase":"F-optimize","event":"start"}
+{"ts":"2026-11-24T15:57:27Z","skill":"stardust:rollout","phase":"F-optimize","event":"end","detail":"health 100; open P1 0 P2 0 P3 0","artifact":"stardust/rollout/optimize/scorecard.json"}
+{"ts":"2026-11-24T15:57:27Z","skill":"stardust:rollout","phase":"G-aem","event":"start"}
+{"ts":"2026-11-24T15:57:34Z","skill":"stardust:rollout","phase":"G-aem","event":"end","detail":"0 candidates"}
+{"ts":"2026-11-24T15:57:34Z","skill":"stardust:rollout","phase":"H-report","event":"start"}
+{"ts":"2026-11-24T15:57:34Z","skill":"stardust:rollout","phase":"H-report","event":"end","detail":"1/1 live+verified; gate 0.01%/0.19%; health 100"}
+{"ts":"2026-11-24T15:57:34Z","skill":"stardust:rollout","phase":"I-dashboard","event":"start"}
+{"ts":"2026-11-24T15:57:38Z","skill":"stardust:rollout","phase":"I-dashboard","event":"end","detail":"1 page live","artifact":"stardust/rollout/dashboard/index.html"}
+{"ts":"2026-11-24T15:57:48Z","skill":"stardust:replica","phase":"handoff","event":"end","detail":"1 page delivered + published (/); published-origin gate 1440 0.01% Δh0 / 360 0.19% Δh0 PASS; done-check complete","artifact":"stardust/rollout/"}

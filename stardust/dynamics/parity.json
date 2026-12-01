@@ -1,0 +1,15 @@
+{
+  "_provenance": { "writtenBy": "stardust:dynamics", "writtenAt": "2026-11-24T15:56:12Z" },
+  "method": "dynamics-detect on / (fresh, 2026-11-24) + stardust/dynamic-features.md; tabs, FAQ and nav rebuilt natively as EDS blocks; Cloudflare beacon routed through the martech contract, disabled",
+  "features": [
+    { "id": "testimonials-tabs", "feature": "testimonials tabs", "class": "I", "pages": 1, "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "verifiedBy": "4 tabs + 4 tabpanels rendered on the live origin; keyboard + click tested at delivery",
+      "checks": [ { "type": "dom-count", "path": "/", "selector": ".testimonials [role=tab]", "min": 4 }, { "type": "dom-count", "path": "/", "selector": ".testimonials [role=tabpanel]", "min": 4 } ] },
+    { "id": "faq-accordion", "feature": "FAQ accordion", "class": "I", "pages": 1, "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "verifiedBy": "faq items with aria-expanded toggles on the live origin",
+      "checks": [ { "type": "dom-count", "path": "/", "selector": ".faq .faq-item", "min": 4 }, { "type": "dom-count", "path": "/", "selector": ".faq button[aria-expanded]", "min": 4 } ] },
+    { "id": "nav-menus", "feature": "header mega menu, dropdown and mobile toggle", "class": "I", "pages": 1, "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "verifiedBy": "chrome-compare vs header contract on the live host: 0 errors (360, 1440)",
+      "checks": [ { "type": "dom-count", "path": "/", "selector": "header .mega", "min": 1 }, { "type": "no-page-errors", "paths": ["/"] } ] }
+  ]
+}

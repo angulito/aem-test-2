@@ -10,64 +10,143 @@
  * governing permissions and limitations under the License.
  */
 
+/*
+ * WKND Trendsetters replica foundation. Tokens, base type, section bands and buttons lifted
+ * from the gated prototype (stardust/prototypes/index-proposed.css), converted mobile-first:
+ * prototype max-width 479 / 767 / 991 → (width >= 480px) / (width >= 768px) / (width >= 992px).
+ */
+
 :root {
   /* colors */
-  --background-color: white;
-  --light-color: #f8f8f8;
-  --dark-color: #505050;
-  --text-color: #131313;
-  --link-color: #3b63fb;
-  --link-hover-color: #1d3ecf;
+  --color-white: #fff;
+  --color-black: #000;
+  --color-yellow: #f4fe8b;
+  --color-lavender: #cbd4ff;
+  --color-purple: #f4e5fc;
+  --color-gray-100: #f5f5f5;
+  --color-gray-200: #e8e8e8;
+  --color-gray-300: #d4d4d4;
+  --color-gray-500: #666;
+  --color-gray-700: #404040;
+  --color-gray-900: #171717;
+  --background-color: var(--color-white);
+  --text-color: var(--color-black);
 
-  /* fonts */
-  --body-font-family: roboto, roboto-fallback, sans-serif;
-  --heading-font-family: roboto-condensed, roboto-condensed-fallback, sans-serif;
+  /* fonts — brand face first, metric-matched local fallback second */
+  --font-heading: syncopate, syncopate-fallback, sans-serif;
+  --font-body: 'Instrument Sans', instrument-sans-fallback, sans-serif;
+  --body-font-family: var(--font-body);
+  --heading-font-family: var(--font-heading);
 
-  /* body sizes */
-  --body-font-size-m: 22px;
-  --body-font-size-s: 19px;
-  --body-font-size-xs: 17px;
+  /* type scale (mobile values; wider steps below) */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.375rem;
+  --text-4xl: 1.5rem;
+  --text-5xl: 1.75rem;
+  --leading-tight: 1.1;
+  --leading-normal: 1.6;
 
-  /* heading sizes */
-  --heading-font-size-xxl: 55px;
-  --heading-font-size-xl: 44px;
-  --heading-font-size-l: 34px;
-  --heading-font-size-m: 27px;
-  --heading-font-size-s: 24px;
-  --heading-font-size-xs: 22px;
+  /* spacing */
+  --space-xxs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 5rem;
+  --space-5xl: 8rem;
 
-  /* nav height */
-  --nav-height: 64px;
+  /* layout */
+  --container-max: 1200px;
+  --container-padding: 1rem;
+  --band-padding: var(--space-3xl);
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-card: 1.25rem;
+  --radius-full: 9999px;
+  --shadow-button: 4px 4px 0 0 #000;
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+
+  /* header: 16px + 50.4px button + 16px + 1px border */
+  --nav-height: 83.4px;
 }
 
-/* fallback fonts */
-@font-face {
-  font-family: roboto-condensed-fallback;
-  size-adjust: 88.82%;
-  src: local('Arial');
-}
-
-@font-face {
-  font-family: roboto-fallback;
-  size-adjust: 99.529%;
-  src: local('Arial');
-}
-
-@media (width >= 900px) {
+@media (width >= 480px) {
   :root {
-    /* body sizes */
-    --body-font-size-m: 18px;
-    --body-font-size-s: 16px;
-    --body-font-size-xs: 14px;
-
-    /* heading sizes */
-    --heading-font-size-xxl: 45px;
-    --heading-font-size-xl: 36px;
-    --heading-font-size-l: 28px;
-    --heading-font-size-m: 22px;
-    --heading-font-size-s: 20px;
-    --heading-font-size-xs: 18px;
+    --text-4xl: 1.75rem;
+    --text-5xl: 2rem;
+    --container-padding: 1.5rem;
   }
+}
+
+@media (width >= 768px) {
+  :root {
+    --text-3xl: 1.5rem;
+    --text-4xl: 2rem;
+    --text-5xl: 2.5rem;
+    --band-padding: var(--space-4xl);
+  }
+}
+
+@media (width >= 992px) {
+  :root {
+    --text-3xl: 2rem;
+    --text-4xl: 2.5rem;
+    --text-5xl: 3.5rem;
+    --band-padding: var(--space-5xl);
+  }
+}
+
+/* metric-matched fallbacks (Linux-available Arial-class faces first) */
+@font-face {
+  font-family: instrument-sans-fallback;
+  src: local('Liberation Sans'), local('Arimo'), local('Arial');
+  size-adjust: 101.37%;
+  ascent-override: 95.69%;
+  descent-override: 24.66%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: syncopate-fallback;
+  src: local('Liberation Sans Bold'), local('Arimo Bold'), local('Arial Bold');
+  font-weight: 700;
+  size-adjust: 155.74%;
+  ascent-override: 48.78%;
+  descent-override: 13.36%;
+  line-gap-override: 4.7%;
+}
+
+@font-face {
+  font-family: syncopate-fallback;
+  src: local('Liberation Sans'), local('Arimo'), local('Arial');
+  font-weight: 400;
+  size-adjust: 150.73%;
+  ascent-override: 50.41%;
+  descent-override: 13.8%;
+  line-gap-override: 4.86%;
+}
+
+/* reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  text-size-adjust: 100%;
 }
 
 body {
@@ -75,17 +154,24 @@ body {
   margin: 0;
   background-color: var(--background-color);
   color: var(--text-color);
-  font-family: var(--body-font-family);
-  font-size: var(--body-font-size-m);
-  line-height: 1.6;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body.appear {
   display: block;
 }
 
-header {
+/* chrome reservation (scoped to the page chrome host, never block-internal headers) */
+body > header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
   height: var(--nav-height);
+  background-color: var(--color-white);
 }
 
 header .header,
@@ -98,52 +184,21 @@ footer .footer[data-block-status="loaded"] {
   visibility: visible;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  margin-top: 0.8em;
-  margin-bottom: 0.25em;
-  font-family: var(--heading-font-family);
-  font-weight: 600;
-  line-height: 1.25;
-  scroll-margin: 40px;
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
-h1 { font-size: var(--heading-font-size-xxl); }
-h2 { font-size: var(--heading-font-size-xl); }
-h3 { font-size: var(--heading-font-size-l); }
-h4 { font-size: var(--heading-font-size-m); }
-h5 { font-size: var(--heading-font-size-s); }
-h6 { font-size: var(--heading-font-size-xs); }
+a,
+a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
 
-p,
-dl,
-ol,
 ul,
-pre,
-blockquote {
-  margin-top: 0.8em;
-  margin-bottom: 0.25em;
-}
-
-code,
-pre {
-  font-size: var(--body-font-size-s);
-}
-
-pre {
-  padding: 16px;
-  border-radius: 8px;
-  background-color: var(--light-color);
-  overflow-x: auto;
-  white-space: pre;
-}
-
-main > div {
-  margin: 40px 16px;
+ol {
+  list-style: none;
 }
 
 input,
@@ -153,42 +208,98 @@ button {
   font: inherit;
 }
 
-/* links */
-a:any-link {
-  color: var(--link-color);
-  text-decoration: none;
-  overflow-wrap: break-word;
+:focus-visible {
+  outline: 2px solid var(--color-black);
+  outline-offset: 2px;
 }
 
-a:hover {
-  color: var(--link-hover-color);
-  text-decoration: underline;
+main .section.inverse :focus-visible {
+  outline-color: var(--color-white);
 }
 
-/* buttons */
+/* type */
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: var(--leading-tight);
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: var(--text-5xl);
+  letter-spacing: -0.02em;
+}
+
+h2 { font-size: var(--text-4xl); }
+h3 { font-size: var(--text-3xl); }
+
+.lede {
+  font-size: var(--text-lg);
+  line-height: var(--leading-normal);
+  font-weight: 400;
+}
+
+.muted {
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--color-gray-500);
+}
+
+.icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+}
+
+.icon img {
+  width: 100%;
+  height: 100%;
+}
+
+/* buttons — prototype .btn on the EDS convention (strong = primary, em = secondary) */
 p.button-wrapper {
-  margin: 12px 0;
+  display: flex;
+  margin: 0;
 }
 
 a.button:any-link,
 button.button {
-  box-sizing: border-box;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  max-width: 100%;
-  margin: 0;
-  border: 2px solid transparent;
-  border-radius: 2.4em;
-  padding: 0.5em 1.2em;
-  font: inherit;
-  font-weight: 500;
-  line-height: 1.25;
-  text-decoration: none;
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid var(--color-black);
+  border-radius: var(--radius-full);
+  background-color: var(--color-black);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-align: center;
   cursor: pointer;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  box-shadow: var(--shadow-button);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+a.button:hover,
+button.button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 0 var(--color-black);
+}
+
+a.button:active,
+button.button:active {
+  transform: translate(0);
+  box-shadow: 2px 2px 0 0 var(--color-black);
+}
+
+a.button.secondary,
+button.button.secondary {
+  background-color: var(--color-white);
+  color: var(--color-black);
 }
 
 a.button[aria-disabled="true"],
@@ -197,129 +308,103 @@ button.button:disabled {
   pointer-events: none;
 }
 
-a.button.primary,
-button.button.primary {
-  border-color: var(--text-color);
-  background-color: var(--text-color);
-  color: var(--background-color);
+main .section.inverse a.button:any-link {
+  border-color: var(--color-white);
+  background-color: var(--color-white);
+  color: var(--color-black);
+  box-shadow: 4px 4px #ffffff4d;
 }
 
-a.button.primary:hover,
-a.button.primary:focus-visible,
-button.button.primary:hover,
-button.button.primary:focus-visible {
-  border-color: var(--dark-color);
-  background-color: var(--dark-color);
-  color: var(--light-color);
+main .section.inverse a.button:hover {
+  box-shadow: 6px 6px #ffffff4d;
 }
 
-a.button.primary[aria-disabled="true"],
-a.button.primary[aria-disabled="true"]:hover,
-a.button.primary[aria-disabled="true"]:focus-visible,
-button.button.primary:disabled,
-button.button.primary:disabled:hover,
-button.button.primary:disabled:focus-visible {
-  background-color: var(--light-color);
-  border-color: var(--light-color);
-  color: var(--dark-color);
-}
-
-a.button.secondary,
-button.button.secondary {
-  border-color: var(--text-color);
-  background-color: transparent;
-  color: var(--text-color);
-}
-
-a.button.secondary:hover,
-a.button.secondary:focus-visible,
-button.button.secondary:hover,
-button.button.secondary:focus-visible {
-  border-color: var(--dark-color);
-  background-color: var(--light-color);
-  color: var(--dark-color);
-}
-
-a.button.secondary[aria-disabled="true"],
-a.button.secondary[aria-disabled="true"]:hover,
-a.button.secondary[aria-disabled="true"]:focus-visible,
-button.button.secondary:disabled,
-button.button.secondary:disabled:hover,
-button.button.secondary:disabled:focus-visible {
-  background-color: var(--light-color);
-  border-color: var(--light-color);
-  color: var(--dark-color);
-}
-
-/* high-impact call-to-action */
-a.button.accent,
-button.button.accent {
-  border-color: var(--link-color);
-  background-color: var(--link-color);
-  color: var(--background-color);
-}
-
-a.button.accent:hover,
-a.button.accent:focus-visible,
-button.button.accent:hover,
-button.button.accent:focus-visible {
-  border-color: var(--link-hover-color);
-  background-color: var(--link-hover-color);
-}
-
-a.button.accent[aria-disabled="true"],
-a.button.accent[aria-disabled="true"]:hover,
-a.button.accent[aria-disabled="true"]:focus-visible,
-button.button.accent:disabled,
-button.button.accent:disabled:hover,
-button.button.accent:disabled:focus-visible {
-  background-color: var(--light-color);
-  border-color: var(--light-color);
-  color: var(--dark-color);
-}
-
-main img {
-  max-width: 100%;
-  width: auto;
-  height: auto;
-}
-
-.icon {
-  display: inline-block;
-  height: 24px;
-  width: 24px;
-}
-
-.icon img {
-  height: 100%;
-  width: 100%;
-}
-
-/* sections */
-main > .section {
-  margin: 40px 0;
-}
-
-main > .section > div {
-  max-width: 1200px;
-  margin: auto;
-  padding: 0 24px;
-}
-
-main > .section:first-of-type {
-  margin-top: 0;
-}
-
-@media (width >= 900px) {
-  main > .section > div {
-    padding: 0 32px;
+@media (width >= 768px) {
+  a.button:any-link,
+  button.button {
+    width: auto;
   }
 }
 
-/* section metadata */
-main .section.light,
-main .section.highlight {
-  background-color: var(--light-color);
-  margin: 0;
-  padding: 40px 0;
+/* sections — every prototype band: .container + .band rhythm */
+main > .section {
+  padding-block: var(--band-padding);
+}
+
+main > .section:empty {
+  display: none;
+}
+
+main > .section > div {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-padding);
+}
+
+/* section metadata styles (closed set): tint = .band--tint, inverse = .band--inverse */
+main .section.tint {
+  background-color: var(--color-gray-100);
+}
+
+main .section.inverse {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* stylelint-disable no-descending-specificity -- edit-mode repaint order is the contract */
+
+/* Experience Workspace edit mode: repaint CTAs from their authored marks (EW3) */
+.prosemirror-editor p > :is(strong, em) > a:any-link,
+.prosemirror-editor p > a:any-link:has(> :is(strong, em):only-child) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid var(--color-black);
+  border-radius: var(--radius-full);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  box-shadow: var(--shadow-button);
+}
+
+.prosemirror-editor p > a:any-link > :is(strong, em) {
+  font-weight: inherit;
+  font-style: inherit;
+}
+
+.prosemirror-editor p > strong > a:any-link,
+.prosemirror-editor p > a:any-link:has(> strong:only-child) {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+.prosemirror-editor p > em > a:any-link,
+.prosemirror-editor p > a:any-link:has(> em:only-child) {
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+
+/* card-as-link inner anchor while editing (EW6) */
+a .prosemirror-editor a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* on-dark edit-mode repaint — must stay last */
+main .section.inverse .prosemirror-editor p :is(strong, em) > a:any-link {
+  border-color: var(--color-white);
+  background-color: var(--color-white);
+  color: var(--color-black);
 }

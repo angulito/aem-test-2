@@ -1,0 +1,83 @@
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 61 text nodes — 10 headings, 4 eyebrows, 5 CTAs, 42 body; 25 img
+  build: 59 text nodes — 10 headings, 4 eyebrows, 5 CTAs, 40 body; 25 img
+  editable texts (outermost h*/p/ul/ol): source 23 / build 49
+  attributes (placeholder/aria-label/title): source 1 / build 5; icons: source 9 / build 8
+  accepted (invisible, nothing lost): 4 SAME IMAGE — "avatar-alex.avif ↔ media_13f2625855c72c71bdba307baf2ec81d6fdbf87d8.avif", "avatar-taylor.avif ↔ media_131fe05464cde628f1eed33ec5aa4cd3a06bdab5f.avif", "avatar-jordan.avif ↔ media_1faa229ca60d0d68de6b7ae18e1ed4f3895e4223d.avif", "avatar-morgan.avif ↔ media_1ff09fc17146606016fcf66dda3db263a83e3bd10.avif"
+root "header" — source: absent (no <header> / [role="banner"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 22 text nodes — 3 headings, 0 eyebrows, 18 CTAs, 1 body; 10 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 2
+  attributes (placeholder/aria-label/title): source 0 / build 6; icons: source 0 / build 14
+root "footer"
+  source: 19 text nodes — 3 headings, 0 eyebrows, 16 CTAs, 0 body; 0 img
+  build: 19 text nodes — 3 headings, 0 eyebrows, 16 CTAs, 0 body; 6 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 6
+  attributes (placeholder/aria-label/title): source 9 / build 15; icons: source 6 / build 6
+  accepted (invisible, nothing lost): 6 SAME ICON — "0 0 33 33 / 1 shape(s) ↔ logo.svg", "0 0 16 16 / 1 shape(s) ↔ facebook.svg", "0 0 16 16 / 3 shape(s) ↔ instagram.svg", "0 0 16 16 / 1 shape(s) ↔ twitter-x.svg" …
+
+Findings: 61 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 10 (owner 0, auto 10) · advisory 61
+  🟠 FONT FORK [main]: 8 matched line(s) render a DIFFERENT face: heading "Fresh looks, bold stories, r": source Syncopate vs build syncopate→sys (-14%); heading "Fresh looks, bold moves, rea": source Syncopate vs build syncopate→sys (-11%); heading "Style in every snapshot": source Syncopate vs build syncopate→sys (-12%); heading "Latest articles": source Syncopate vs build syncopate→sys (-19%); heading "Tennis style, redefined": source Syncopate vs build syncopate→sys (-12%); heading "Sunkissed and effortless": source Syncopate vs build syncopate→sys (-14%); heading "Party fits that pop": source Syncopate vs build syncopate→sys (-15%); heading "Fresh looks, bold stories, r": source Syncopate vs build syncopate→sys (-14%). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟠 EXTRA [header]: build cta "Skip to main content" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fashion Blog" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Trends" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build heading "Casual" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Streetwear Everyday looks, always fresh." has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sporty Move easy, look sharp." has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Party Turn heads after dark." has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build heading "Now Trending" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tennis Serve up cool style." has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Beach Chill fits, sun vibes." has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Festival Dance, play, repeat." has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build heading "Inspo" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Style Files Curated looks, daily drops." has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Blog Watch Fresh brands, hot takes." has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "How To Trend tips, made easy." has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fresh fits, bold moves See how trendsetters own " has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "About" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Blog" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Contact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "FAQ" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Subscribe" has no source source — Unexpected node with no source.
+  🟡 MISSING BODY [main]: source body "June 12, 2024"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "4 min read"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [main]: build body "June 12, 2024 • 4 min read" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA TITLE [main]: build <a> title="See case" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="All stories" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <nav> aria-label="Breadcrumb" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="See more" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING ICON [main]: source inline svg 0 0 16 16 / 1 shape(s) (12×12) at "home case studies" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON MOVED [main]: source inline svg 0 0 24 24 / 2 shape(s) (20×20) at "how do i spot the latest trends?" is at "button#1" in the build — same icon, paired by order within "got questions? we've got answers.". Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg 0 0 24 24 / 2 shape(s) (20×20) at "can i share my own outfit pics?" is at "button#2" in the build — same icon, paired by order within "got questions? we've got answers.". Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg 0 0 24 24 / 2 shape(s) (20×20) at "where do you find your style inspo?" is at "button#3" in the build — same icon, paired by order within "got questions? we've got answers.". Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg 0 0 24 24 / 2 shape(s) (20×20) at "how can i join your community?" is at "button#4" in the build — same icon, paired by order within "got questions? we've got answers.". Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EXTRA [header]: build body "Support" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA TITLE [header]: build <a> title="Fashion Blog" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main navigation" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="About" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Blog" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Subscribe" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Toggle navigation" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: build image logo.svg (32×32) at "fashion blog" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 16 16 / 1 shape(s) (0×0) at "trends" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image mega-target.svg (16×16) at "streetwear everyday looks, always fresh." has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image mega-circle.svg (16×16) at "sporty move easy, look sharp." has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image mega-circle.svg (16×16) at "party turn heads after dark." has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image mega-circle.svg (16×16) at "tennis serve up cool style." has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image mega-circle.svg (16×16) at "beach chill fits, sun vibes." has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image mega-circle.svg (16×16) at "festival dance, play, repeat." has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image mega-doc.svg (16×16) at "style files curated looks, daily drops." has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image mega-doc.svg (16×16) at "blog watch fresh brands, hot takes." has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image mega-doc.svg (16×16) at "how to trend tips, made easy." has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 16 16 / 1 shape(s) (0×0) at "fresh fits, bold moves see how trendsett" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 16 16 / 1 shape(s) (0×0) at "support" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 3 shape(s) (24×24) at "toggle navigation" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA TITLE [footer]: build <a> title="Fashion Blog" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [footer]: build <a> title="Facebook" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [footer]: build <a> title="Instagram" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [footer]: build <a> title="X" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [footer]: build <a> title="LinkedIn" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [footer]: build <a> title="YouTube" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

@@ -1,0 +1,117 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-11-24T15:11:45Z",
+    "stardustVersion": "0.46.7"
+  },
+  "site": {
+    "originUrl": "https://www.wknd-trendsetters.site",
+    "deployUrl": null,
+    "extractedAt": "2026-11-24T14:48:11.834Z",
+    "pageCap": 1,
+    "totalDiscovered": 1,
+    "crawled": 1
+  },
+  "direction": {
+    "resolvedAt": "2026-11-24T14:49:45.588Z",
+    "phrase": "same-design migration (replica, bounded-single)",
+    "directionFile": "stardust/direction.md",
+    "iaFidelity": "verbatim"
+  },
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-11-24T14:48:11.834Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://www.wknd-trendsetters.site/",
+      "title": "WKND Trendsetters - Fresh Looks, Bold Stories, Real Life",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-24T14:48:11.834Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-11-24T14:57:26Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-24T15:09:47Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-24T15:11:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": "stardust/migrated/index.html"
+    }
+  ],
+  "migrate": {
+    "at": "2026-11-24T15:11:18Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 25,
+    "bundledAssets": [
+      "favicon.svg",
+      "fonts/instrument-sans-latin.woff2",
+      "fonts/syncopate-400-latin.woff2",
+      "fonts/syncopate-700-latin.woff2",
+      "images/adventure-spots.avif",
+      "images/avatar-alex.avif",
+      "images/avatar-jordan.avif",
+      "images/avatar-morgan.avif",
+      "images/avatar-taylor.avif",
+      "images/beach-destination.avif",
+      "images/campus-life.avif",
+      "images/campus-tour.avif",
+      "images/concert-crowd.avif",
+      "images/fashion-inspiration.avif",
+      "images/fundraising-event.avif",
+      "images/gaming-tournaments.avif",
+      "images/hero-family-vacation.avif",
+      "images/hero-hiphop-dance.avif",
+      "images/hero-music-concert.avif",
+      "images/mobile-game-character.avif",
+      "images/networking-event.avif",
+      "images/tab-campus.avif",
+      "images/tab-staff.avif",
+      "index-proposed.css",
+      "index-proposed.js"
+    ],
+    "pages": [
+      {
+        "slug": "index",
+        "file": "stardust/migrated/index.html",
+        "assetsBundled": 25
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-11-24T15:11:18Z",
+      "rendered": [
+        "index"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

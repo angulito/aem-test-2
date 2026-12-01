@@ -1,0 +1,15 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.wknd-trendsetters.site/ (live side from cache stardust/replica/gates/index-1440/chrome-live.json, probed 2026-11-24T14:52:47.841Z — delete the file to re-probe)
+  build: http://localhost:3000/
+
+■ header: 2 delta(s) — 6 paired of 6/6 texts, 3/3 icons
+  region live:  div.navbar — auto-detected (no usable <header> landmark), box 0,0 1440×83; selector body > div
+  region build: header.header-wrapper — outermost <header>, box 0,0 1440×83; selector body > header
+  PAIR         "Subscribe"  tag <div> → <a>; backgroundColor rgba(0, 0, 0, 0) → rgb(0, 0, 0); paddingTop 0px → 12px; paddingRight 0px → 24px; paddingBottom 0px → 12px; paddingLeft 0px → 24px; borderRadius 0px → 9999px; Δx -26px (1203→1177); Δy -14px (30→16); Δw +52px (67→119); Δh +28px (22→50)
+  EXTRA        "Skip to main content"  build hidden text "Skip to main content" on <a> has no live source in any channel
+
+■ footer: ✓ parity — 19 paired of 19/19 texts, 6/6 icons
+  region live:  footer.footer.inverse-footer — outermost <footer>, box 0,5300 1440×367; selector body > footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,5300 1440×367; selector body > footer
+
+✗ 2 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

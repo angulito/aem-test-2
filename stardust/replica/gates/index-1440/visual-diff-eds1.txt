@@ -1,0 +1,865 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/index-1440/vdiff-eds1/
+
+build red flags (advisory): 
+  • SURFACE/GROUND MISMATCH: heading "Fresh looks, bold stories, real " is rgb(0, 0, 0) in build vs rgb(255, 255, 255) in source (luminance 0 vs 255). A matched heading renders on a different ground (dark vs light) — check the section background.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 5216,
+  "textLen": 1254,
+  "images": [
+   {
+    "src": "hero-hiphop-dance.avif",
+    "natural": "800x547",
+    "rendered": "268x179",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-family-vacation.avif",
+    "natural": "800x547",
+    "rendered": "268x179",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-music-concert.avif",
+    "natural": "800x547",
+    "rendered": "268x179",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adventure-spots.avif",
+    "natural": "800x547",
+    "rendered": "564x376",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-hiphop-dance.avif",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beach-destination.avif",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "concert-crowd.avif",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "campus-life.avif",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gaming-tournaments.avif",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mobile-game-character.avif",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fashion-inspiration.avif",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "campus-tour.avif",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-hiphop-dance.avif",
+    "natural": "800x547",
+    "rendered": "568x426",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tab-campus.avif",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tab-staff.avif",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mobile-game-character.avif",
+    "natural": "800x547",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar-alex.avif",
+    "natural": "800x800",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar-taylor.avif",
+    "natural": "800x800",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar-jordan.avif",
+    "natural": "800x800",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar-morgan.avif",
+    "natural": "800x800",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-hiphop-dance.avif",
+    "natural": "800x547",
+    "rendered": "274x171",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fundraising-event.avif",
+    "natural": "800x547",
+    "rendered": "274x171",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-family-vacation.avif",
+    "natural": "800x547",
+    "rendered": "274x171",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mobile-game-character.avif",
+    "natural": "800x547",
+    "rendered": "274x171",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "networking-event.avif",
+    "natural": "800x547",
+    "rendered": "1152x559",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Fresh looks, bold stories, real ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "56px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Fresh looks, bold moves, real st",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Style in every snapshot",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Latest articles",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Tennis style, redefined",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sunkissed and effortless",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Party fits that pop",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Game on, style up",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Got questions? We've got answers",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Fresh looks, bold stories, real ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Fashion Blog",
+    "color": "rgb(0, 0, 0)"
+   },
+   {
+    "text": "Casual Cool",
+    "color": "rgb(0, 0, 0)"
+   },
+   {
+    "text": "Beach Vibes",
+    "color": "rgb(0, 0, 0)"
+   },
+   {
+    "text": "Night Out",
+    "color": "rgb(0, 0, 0)"
+   },
+   {
+    "text": "Sport Mode",
+    "color": "rgb(0, 0, 0)"
+   },
+   {
+    "text": "Fashion Blog",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "utility-text-align-center",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "utility-text-align-center",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "utility-position-relative",
+    "width": 1152,
+    "left": 144
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 5216,
+  "textLen": 1275,
+  "images": [
+   {
+    "src": "logo.svg",
+    "natural": "33x33",
+    "rendered": "32x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mega-target.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mega-circle.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mega-circle.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mega-circle.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mega-circle.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mega-circle.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mega-doc.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mega-doc.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mega-doc.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1805af835115e90e6f2179ba40218de7ea88b87ac.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "268x179",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_185f4a5231c8e542de7eec6fb42dd435d6cf91a49.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "268x179",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_106f8a3b75382523a6c09321d16df127401cc28b3.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "268x179",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1f98c71cb1c3ef78f9f9df1aef344d14141c1e3fd.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "564x376",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1805af835115e90e6f2179ba40218de7ea88b87ac.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1f256fca58bb689e6094e29f99c257c0146beab64.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_161f0314b8b9a4f9bf53529e0368032283137cc49.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_13b67ead525273200d9bde85e9c42066428b3ed30.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_199bada52174f0ef639c4c8f0b8e890f5327a59ea.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_18fcd9d26c7281938a8471f6b76c4999350a1d7f4.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1797bcbc0b16f9fe57859d2fbec084e3c48fc4767.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1fdf3521b9a522011e0885e5a15fcdebf062828e0.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "279x279",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1805af835115e90e6f2179ba40218de7ea88b87ac.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "568x426",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_142ee6a1544939391066fe8bc82c47e60b165934a.avif?width=750&format=avif&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_170e5cb749e3488a83df454f29c4f38bcaf8459b9.avif?width=750&format=avif&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_18fcd9d26c7281938a8471f6b76c4999350a1d7f4.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_13f2625855c72c71bdba307baf2ec81d6fdbf87d8.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x800",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_131fe05464cde628f1eed33ec5aa4cd3a06bdab5f.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x800",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1faa229ca60d0d68de6b7ae18e1ed4f3895e4223d.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x800",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1ff09fc17146606016fcf66dda3db263a83e3bd10.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x800",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1805af835115e90e6f2179ba40218de7ea88b87ac.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "274x171",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_123877e46ddefaaa293f472e393d25ce73180734a.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "274x171",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_185f4a5231c8e542de7eec6fb42dd435d6cf91a49.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "274x171",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_18fcd9d26c7281938a8471f6b76c4999350a1d7f4.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "274x171",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1fb9ccddf04c237a7ce764f1710d609fa79b3e3f2.avif?width=2000&format=webply&optimize=medium",
+    "natural": "800x547",
+    "rendered": "1152x559",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo.svg",
+    "natural": "33x33",
+    "rendered": "32x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "facebook.svg",
+    "natural": "16x16",
+    "rendered": "16x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "instagram.svg",
+    "natural": "16x16",
+    "rendered": "16x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "twitter-x.svg",
+    "natural": "16x16",
+    "rendered": "16x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkedin.svg",
+    "natural": "16x16",
+    "rendered": "16x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "youtube.svg",
+    "natural": "16x16",
+    "rendered": "16x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Fresh looks, bold stories, real ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "56px",
+    "family": "syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Fresh looks, bold moves, real st",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Style in every snapshot",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Latest articles",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Tennis style, redefined",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sunkissed and effortless",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Party fits that pop",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Game on, style up",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Got questions? We've got answers",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Fresh looks, bold stories, real ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "syncopate",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Fashion Blog",
+    "color": "rgb(0, 0, 0)"
+   },
+   {
+    "text": "Casual Cool",
+    "color": "rgb(0, 0, 0)"
+   },
+   {
+    "text": "Beach Vibes",
+    "color": "rgb(0, 0, 0)"
+   },
+   {
+    "text": "Night Out",
+    "color": "rgb(0, 0, 0)"
+   },
+   {
+    "text": "Sport Mode",
+    "color": "rgb(0, 0, 0)"
+   },
+   {
+    "text": "Fashion Blog",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero-grid",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "feature-grid",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "gallery-title",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "gallery-sub",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "testimonials-panel",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "articles-title",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "articles-sub",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "articles-grid",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "faq-grid",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "cta-card",
+    "width": 1152,
+    "left": 144
+   }
+  ]
+ }
+}
